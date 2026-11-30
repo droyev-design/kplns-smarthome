@@ -364,7 +364,7 @@ details.dd>.dd-body>:first-child{margin-top:4px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-  {"@type":"WebPage","@id":"https://kplns.com/radar/methodology.html#webpage","url":"https://kplns.com/radar/methodology.html","dateModified":"2026-11-14","name":"מתודולוגיה — ראדאר הסלמה ישראל ואיראן","description":"איך נקבעת הרמה, מה מדליק כל מדד, על מה מבוססים הספים, ומה המערכת לא יכולה לעשות.","inLanguage":["he-IL","en"],"breadcrumb":{"@id":"https://kplns.com/radar/methodology.html#breadcrumb"}},
+  {"@type":"WebPage","@id":"https://kplns.com/radar/methodology.html#webpage","url":"https://kplns.com/radar/methodology.html","dateModified":"2026-11-30","name":"מתודולוגיה — ראדאר הסלמה ישראל ואיראן","description":"איך נקבעת הרמה, מה מדליק כל מדד, על מה מבוססים הספים, ומה המערכת לא יכולה לעשות.","inLanguage":["he-IL","en"],"breadcrumb":{"@id":"https://kplns.com/radar/methodology.html#breadcrumb"}},
   {"@type":"BreadcrumbList","@id":"https://kplns.com/radar/methodology.html#breadcrumb","itemListElement":[
     {"@type":"ListItem","position":1,"name":"ראדאר הסלמה","item":"https://kplns.com/radar/"},
     {"@type":"ListItem","position":2,"name":"מתודולוגיה","item":"https://kplns.com/radar/methodology.html"}
@@ -1472,7 +1472,7 @@ details.dd>.dd-body>:first-child{margin-top:4px}
 
     
 
-    <p>משפחות שמסומנות <b>הקשר בלבד</b> (כיום: אזהרות מסע, מרחב אווירי ירדן, תעופה צבאית באזור, חריגות תרמיות, שיבוש GPS בהורמוז, השווקים, שוק הניבוי, NOTAM ו-StrikeRadar) נמדדות, נשמרות ומופיעות בטבלה עם הסף החי שלהן, אבל אינן מצביעות; העמודה האחרונה שלהן כותבת "הקשר בלבד". משפחת דעה אחת (ויקיפדיה, מצר הורמוז) מצביעה במדד האיראני, ולכן מסנן הפעולה/דעה חי.</p>
+    <p>משפחות שמסומנות <b>הקשר בלבד</b> (כיום: אזהרות מסע, מרחב אווירי ירדן, תעופה צבאית באזור, חריגות תרמיות, שיבוש GPS בהורמוז, השווקים, שוק הניבוי ו-StrikeRadar) נמדדות, נשמרות ומופיעות בטבלה עם הסף החי שלהן, אבל אינן מצביעות; העמודה האחרונה שלהן כותבת "הקשר בלבד". משפחת דעה אחת (ויקיפדיה, מצר הורמוז) מצביעה במדד האיראני, ולכן מסנן הפעולה/דעה חי.</p>
 
     <p><b>התוצאה במדד האיראני, נאמרת במפורש:</b> שלוש משפחות מצביעות משלושה ספקים — אינטרנט באיראן (IODA), חיישני RIPE Atlas ועניין ציבורי בוויקיפדיה. IODA ו-RIPE Atlas הם תופעה אחת וקול אחד (מ-23.10.2026), ולכן רמה 2 היא המקסימום. (עד 8.10.2026 היו שתיים, עם תעופה צבאית באזור; בין 8.10.2026 ל-21.10.2026 אחת.) התקרה נגזרת
     בקוד מרשימת המשפחות המצביעות ומתפרסמת בשדה <code>max_level</code>, כדי
@@ -1626,19 +1626,11 @@ details.dd>.dd-body>:first-child{margin-top:4px}
             לו מידע פרטי קורא את אותן כותרות, וב-1.9.2026 הסף (2% ליום) היה גבוה מהמקסימום שנמדד עד אז (0.87% ליום, מתוך 26 ימים שמורים); ב-21.10.2026 הוא נחצה לראשונה</td>
             <td data-label="לאיזה מדד">— הקשר בלבד</td></tr>
         <tr><td data-label="">הודעות NOTAM — מרחב ישראל</td><td data-label="מקור">brin.iaa.gov.il</td>
-            <td data-label="מה מדליק"><b>לא מדליק כלום</b> — <b>הקשר בלבד מ-1.9.2026</b>, ואינו
-            מצביע. הדף נקרא לכל היותר פעם בשעה ונשמר במטמון (כ-1.21MB לקריאה;
-            קריאה בכל מחזור = כ-58MB ליום מאתר ממשלתי). נמדדים: מספר ההודעות
-            הפעילות, כמה מהן כוללות CLSD, כמה סוגרות בהיקף רחב (AD CLSD, או
-            ATS RTE ... CLSD, או CLSD TO ALL [DOM] FLT), וכמה מזהים
-            נוספו/נעלמו מאז הקריאה הקודמת. <b>נוכחות אינה שינוי</b> — במדידה
-            יחידה ב-1.9.2026 היו 106 הודעות ו-57 עם סגירה, ורובן שגרה: 21
-            רחפנים, 12 מסלולים, וכל ארבע סגירות השדה נומקו DUE WIP.
-            <b>נכשל סגור:</b> חסימת Radware (עמוד קפצ'ה בקוד 200), קיטוע, דף
-            שאינו דף ה-NOTAM, פחות מ-20 מזהים, או ספירת CLSD שאינה תואמת את
-            הדף — כולם מסמנים "לא נקרא", לעולם לא "שקט"</td>
-            <td data-label="לאיזה מדד">אין עדיין קו בסיס — 30 יום של קריאות שעתיות <b>וגם</b> אירוע
-            מרחב-אווירי אחד לפחות בתוכן</td></tr>
+            <td data-label="מה מדליק"><b>פער מוצהר — לא נקרא כרגע.</b> האתר של רשות שדות התעופה
+            חוסם את השרת בהגנת בוטים (Radware) מאז נובמבר 2026, ולכן המדד הוסר מהטבלה ומהספירה
+            ולא יכול להדליק דבר. הוא היה בכל מקרה הקשר בלבד וללא הצבעה. אם החסימה תוסר הוא ייבדק מחדש
+            לפני שיוחזר</td>
+            <td data-label="לאיזה מדד">—</td></tr>
         <tr><td data-label="">StrikeRadar</td><td data-label="מקור">usstrikeradar.com</td>
             <td data-label="מה מדליק"><b>לא מדליק כלום</b> — הקשר בלבד</td><td data-label="לאיזה מדד">—</td></tr>
       </tbody>
@@ -1768,7 +1760,7 @@ details.dd>.dd-body>:first-child{margin-top:4px}
 
     
 
-    <p>Families marked <b>context only</b> (today: travel advisories, Jordanian airspace, regional military aviation, satellite thermal anomalies, Hormuz GPS interference, the markets, the prediction market, NOTAM and StrikeRadar) are measured, stored and listed below with their live thresholds, but cast no vote; their last column reads "context only". One belief family (Wikipedia, Strait of Hormuz) votes on the Iran index, so the action/belief guard is live.</p>
+    <p>Families marked <b>context only</b> (today: travel advisories, Jordanian airspace, regional military aviation, satellite thermal anomalies, Hormuz GPS interference, the markets, the prediction market and StrikeRadar) are measured, stored and listed below with their live thresholds, but cast no vote; their last column reads "context only". One belief family (Wikipedia, Strait of Hormuz) votes on the Iran index, so the action/belief guard is live.</p>
 
     <p><b>The consequence on the Iran index, said plainly:</b> three voting families over three providers — Iranian internet (IODA), RIPE Atlas probes and Wikipedia attention. IODA and RIPE Atlas are one phenomenon and one vote (since 2026-10-23), so level 2 is the maximum. (Until 2026-10-08 there were two, with regional military aviation; between 2026-10-08 and 2026-10-21 there was one.) The ceiling is derived
     in code from the voting roster and published in a <code>max_level</code>
@@ -1954,22 +1946,12 @@ details.dd>.dd-body>:first-child{margin-top:4px}
             no private information reads the same headlines, and on 2026-09-01 the bar (2% per day) sat above the highest value recorded until then (0.87% per day, over 26 stored days); it was first crossed on 2026-10-21</td>
             <td data-label="Which index">— context only</td></tr>
         <tr><td data-label="">Israeli NOTAMs — airspace closures</td><td data-label="Source">brin.iaa.gov.il</td>
-            <td data-label="What lights it"><b>Lights nothing</b> — <b>context only since 2026-09-01</b>,
-            and it casts no vote. The page is read at most once an hour and
-            cached (~1.21MB a read; reading it every cycle would be ~58MB a day
-            off a government host). Measured: the number of active notices, how
-            many carry CLSD, how many close at a wide scope (AD CLSD, or
-            ATS RTE ... CLSD, or CLSD TO ALL [DOM] FLT), and how many ids
-            appeared/disappeared since the previous read. <b>Presence is not
-            change</b> — on a single measurement on 2026-09-01 there were 106
-            notices and 57 with a closure, mostly routine: 21 drones, 12
-            runways, and all four aerodrome closures annotated DUE WIP.
-            <b>Fails closed:</b> a Radware block (a captcha page at HTTP 200),
-            a truncation, a page that is not the NOTAM page, fewer than 20 ids,
-            or a CLSD count that does not reconcile with the page — each marks
-            the family unread, never quiet</td>
-            <td data-label="Which index">No baseline yet — 30 days of hourly readings <b>and</b> at
-            least one airspace event inside them</td></tr>
+            <td data-label="What lights it"><b>Declared gap — not read at present.</b> The Israel Airports
+            Authority's site has blocked this server with bot protection (Radware) since November 2026,
+            so the indicator is removed from the table and from the counts and cannot light anything.
+            It was context only with no vote in any case. If the block is lifted it will be re-checked
+            before it is restored</td>
+            <td data-label="Which index">—</td></tr>
         <tr><td data-label="">StrikeRadar</td><td data-label="Source">usstrikeradar.com</td>
             <td data-label="What lights it"><b>Lights nothing</b> — context only</td><td data-label="Which index">—</td></tr>
       </tbody>
@@ -2395,15 +2377,15 @@ details.dd>.dd-body>:first-child{margin-top:4px}
       <li><b>רטוריקת מנהיגים —</b> הוצאה לחלוטין. ב-19 ביוני 2025 נאמר "החלטה בתוך
       שבועיים", והתקיפה הגיעה תוך יומיים. סיגנל שיכול להיות אנטי-מתואם עם האמת
       בדיוק ברגע הקריטי אינו סיגנל.</li>
-      <li><b>הודעות NOTAM לישראל — קיימות מ-1.9.2026, כהקשר בלבד.</b> מה
+      <li><b>הודעות NOTAM לישראל — נקראו 1.9.2026–10.11.2026 כהקשר בלבד; כיום פער מוצהר.</b> מה
       שנכתב כאן קודם — שאין בכלל ערוץ NOTAM — התברר ב-1.9.2026 כלא נכון
       לחצי הישראלי: דף שירות המידע התעופתי של רשות שדות התעופה
       (brin.iaa.gov.il/aeroinfo) פתוח לגמרי — HTTP 200, כ-1.21MB, 106 מזהי
       NOTAM ו-57 מופעי CLSD במדידה חיה באותו יום, בלי קפצ'ה, עוגייה, מפתח או
       הרשמה. הסקר של 17.8 בדק "gov.il CAA" וקיבל 403, ומעולם לא ניסה את
       שרת רשות שדות התעופה. המשפחה נוספה כ<b>הקשר בלבד</b>, בלי קול, עד
-      שיהיה לה קו בסיס נמדד — סעיף 05. הפער שנשאר הוא NOTAM לאיראן ולאזור,
-      והוא נשאר בדיוק כפי שנבדק:</li>
+      שיהיה לה קו בסיס נמדד — סעיף 05. מאז 10.11.2026 האתר חוסם את השרת בהגנת בוטים (Radware) והמדד הוצא מהתצוגה — הפער הזה הוא כעת מוצהר, כמו
+      NOTAM לאיראן ולאזור, ושניהם נשארים בדיוק כפי שנבדקו:</li>
       <li><b>הודעות NOTAM לאיראן ולאזור —</b> האות האיכותי ביותר שאין לנו: מדינה שמפרסמת NOTAM
       וסוגרת מרחב אווירי עושה צעד יקר וקשה לזיוף. נבדק לעומק פעמיים (16.8 ו-17.8):
       כל ערוץ חינמי שנבדק חסום מהשרת — מערכות ה-NOTAM של ה-FAA מחזירות 403/401,
@@ -2506,8 +2488,8 @@ details.dd>.dd-body>:first-child{margin-top:4px}
       was "a decision within two weeks", and the strike came within two days.
       A signal that can be anti-correlated with the truth at exactly the
       critical moment is not a signal.</li>
-      <li><b>Israeli NOTAMs — we have had these since 2026-09-01, as context
-      only.</b> What used to stand here — that there is no NOTAM channel at
+      <li><b>Israeli NOTAMs — read 2026-09-01 to 2026-11-10 as context only; now a declared
+      gap.</b> What used to stand here — that there is no NOTAM channel at
       all — turned out on 2026-09-01 to be wrong about the Israeli half: the
       Israel Airports Authority's Aeronautical Information Service page
       (brin.iaa.gov.il/aeroinfo) is completely open — HTTP 200, ~1.21MB, 106
@@ -2515,8 +2497,8 @@ details.dd>.dd-body>:first-child{margin-top:4px}
       captcha, cookie, key or registration. The 17.8 survey tested "gov.il
       CAA" and got a 403, and never tried the Airports Authority host. The
       family was added as <b>context only</b>, with no vote, until it has a
-      measured baseline — section 05. The gap that remains is NOTAMs for Iran
-      and the region, and it stands exactly as tested:</li>
+      measured baseline — section 05. Since 2026-11-10 the site has blocked this server with bot protection (Radware) and the indicator is
+      removed from the display — that gap is now declared, like NOTAMs for Iran and the region, and both stand exactly as tested:</li>
       <li><b>NOTAMs for Iran and the region —</b> the best-quality signal we do not have: a state that
       issues a NOTAM and closes airspace is taking a costly, hard-to-fake step.
       Tested in depth twice (16.8 and 17.8): every free channel tested is
@@ -2933,7 +2915,7 @@ details.dd>.dd-body>:first-child{margin-top:4px}
     <a href="/radar/"><span data-lang="he">← חזרה למצב הנוכחי בראדאר</span><span data-lang="en">← Back to the current radar state</span></a>
   </div>
 
-  <div class="stamp">Last methodology update: 2026-11-14</div>
+  <div class="stamp">Last methodology update: 2026-11-30</div>
 
   </main>
 
