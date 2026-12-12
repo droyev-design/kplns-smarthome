@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-12T14:43:09+00:00",
+ "generated": "2026-12-12T15:42:46+00:00",
  "history": [
-  {
-   "t": 1796483546,
-   "il": 0,
-   "ir": 0,
-   "deg": 0
-  },
-  {
-   "t": 1796485359,
-   "il": 0,
-   "ir": 0,
-   "deg": 0
-  },
   {
    "t": 1796487190,
    "il": 0,
@@ -2016,6 +2004,18 @@
    "il": 0,
    "ir": 0,
    "deg": 1
+  },
+  {
+   "t": 1797088372,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
+  },
+  {
+   "t": 1797090166,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
   }
  ],
  "indices": [
@@ -2089,8 +2089,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "57 מטוסים אזרחיים באזור",
-     "value_en": "57 civil aircraft in the area",
+     "value": "42 מטוסים אזרחיים באזור",
+     "value_en": "42 civil aircraft in the area",
      "range": "25–65",
      "threshold_now": "פחות מ-15 מטוסים",
      "threshold_now_en": "<15 aircraft",
@@ -2122,7 +2122,7 @@
      "reason_en": "",
      "value": "4 מטוסים מעל ירדן",
      "value_en": "4 aircraft over Jordan",
-     "range": "1–7",
+     "range": "1–6",
      "threshold_now": "",
      "threshold_now_en": "",
      "watch": "",
@@ -2278,8 +2278,8 @@
      "value": "ברנט $83.0 · דולר 3.33 ₪",
      "value_en": "Brent $83.0 · USD 3.33 ILS",
      "range": "",
-     "threshold_now": "ברנט $90.1 ומעלה · דולר 3.43 ₪ ומעלה",
-     "threshold_now_en": "Brent ≥$90.1 · USD/ILS ≥3.43",
+     "threshold_now": "ברנט $90.0 ומעלה · דולר 3.43 ₪ ומעלה",
+     "threshold_now_en": "Brent ≥$90.0 · USD/ILS ≥3.43",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2492,11 +2492,11 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "קישוריות תקינה: merit-nt 30 מול חציון 26 (×1.16) · ping-slash24 ×0.98 · Google ×1.03 מהתחזית · 41,496 מסלולי BGP (תצוגה בלבד)",
-     "value_en": "Connectivity normal: merit-nt 30 vs a median of 26 (1.16x) · ping-slash24 0.98x · Google 1.03x its forecast · 41,496 BGP routes (display only)",
+     "value": "קישוריות תקינה: merit-nt 35 מול חציון 26 (×1.33) · ping-slash24 ×0.99 · Google ×1.05 מהתחזית · 41,499 מסלולי BGP (תצוגה בלבד)",
+     "value_en": "Connectivity normal: merit-nt 35 vs a median of 26 (1.33x) · ping-slash24 0.99x · Google 1.05x its forecast · 41,499 BGP routes (display only)",
      "range": "23–40",
-     "threshold_now": "merit-nt פחות מ-13 · ping-slash24 פחות מ-9,143 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
-     "threshold_now_en": "merit-nt <13 · ping-slash24 <9,143 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
+     "threshold_now": "merit-nt פחות מ-13 · ping-slash24 פחות מ-9,138 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
+     "threshold_now_en": "merit-nt <13 · ping-slash24 <9,138 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2619,8 +2619,8 @@
      "value": "ברנט $83.0 · דולר 3.33 ₪",
      "value_en": "Brent $83.0 · USD 3.33 ILS",
      "range": "",
-     "threshold_now": "ברנט $90.1 ומעלה · דולר 3.43 ₪ ומעלה",
-     "threshold_now_en": "Brent ≥$90.1 · USD/ILS ≥3.43",
+     "threshold_now": "ברנט $90.0 ומעלה · דולר 3.43 ₪ ומעלה",
+     "threshold_now_en": "Brent ≥$90.0 · USD/ILS ≥3.43",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2709,8 +2709,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "105 חיישנים מחוברים באיראן (חציון 94; בקרה — ישראל 42)",
-     "value_en": "105 probes connected in Iran (median 94; control — Israel 42)",
+     "value": "104 חיישנים מחוברים באיראן (חציון 94; בקרה — ישראל 42)",
+     "value_en": "104 probes connected in Iran (median 94; control — Israel 42)",
      "range": "88–103",
      "threshold_now": "פחות מ-47 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<47 connected probes, on 2 consecutive checks",
@@ -2903,7 +2903,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2026-12-12T14:43:09+00:00",
+  "generated": "2026-12-12T15:42:46+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2915,7 +2915,7 @@
     "key": "iran",
     "label_he": "איראן",
     "label_en": "Iran",
-    "cloud": 26,
+    "cloud": 31,
     "cat": "partly",
     "cat_he": "מעונן חלקית",
     "cat_en": "partly cloudy",
@@ -2933,38 +2933,38 @@
      {
       "he": "איספהאן",
       "en": "Isfahan",
-      "cloud": 13,
+      "cloud": 19,
       "cat": "clear"
      },
      {
       "he": "נתנז/פורדו",
       "en": "Natanz/Fordow",
-      "cloud": 24,
+      "cloud": 32,
       "cat": "partly"
      },
      {
       "he": "תבריז",
       "en": "Tabriz",
-      "cloud": 28,
+      "cloud": 32,
       "cat": "partly"
      },
      {
       "he": "כרמנשאה",
       "en": "Kermanshah",
-      "cloud": 67,
+      "cloud": 70,
       "cat": "partly"
      }
     ],
-    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 26% · בעונה זו כ-51% מהחלונות המקבילים היו מעוננים חלקית",
-    "text_en": "Iran: partly cloudy · mean cloud cover 26% · this season ~51% of comparable 12-hour windows were partly cloudy",
-    "pts_he": "טהרן 0% · איספהאן 13% · נתנז/פורדו 24% · תבריז 28% · כרמנשאה 67%",
-    "pts_en": "Tehran 0% · Isfahan 13% · Natanz/Fordow 24% · Tabriz 28% · Kermanshah 67%"
+    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 31% · בעונה זו כ-51% מהחלונות המקבילים היו מעוננים חלקית",
+    "text_en": "Iran: partly cloudy · mean cloud cover 31% · this season ~51% of comparable 12-hour windows were partly cloudy",
+    "pts_he": "טהרן 0% · איספהאן 19% · נתנז/פורדו 32% · תבריז 32% · כרמנשאה 70%",
+    "pts_en": "Tehran 0% · Isfahan 19% · Natanz/Fordow 32% · Tabriz 32% · Kermanshah 70%"
    },
    {
     "key": "israel",
     "label_he": "ישראל",
     "label_en": "Israel",
-    "cloud": 52,
+    "cloud": 51,
     "cat": "partly",
     "cat_he": "מעונן חלקית",
     "cat_en": "partly cloudy",
@@ -2976,21 +2976,21 @@
      {
       "he": "תל אביב",
       "en": "Tel Aviv",
-      "cloud": 52,
+      "cloud": 51,
       "cat": "partly"
      }
     ],
-    "text_he": "ישראל: מעונן חלקית · עננות ממוצעת 52% · בעונה זו כ-50% מהחלונות המקבילים היו מעוננים חלקית",
-    "text_en": "Israel: partly cloudy · mean cloud cover 52% · this season ~50% of comparable 12-hour windows were partly cloudy",
+    "text_he": "ישראל: מעונן חלקית · עננות ממוצעת 51% · בעונה זו כ-50% מהחלונות המקבילים היו מעוננים חלקית",
+    "text_en": "Israel: partly cloudy · mean cloud cover 51% · this season ~50% of comparable 12-hour windows were partly cloudy",
     "pts_he": "",
     "pts_en": ""
    }
   ],
   "fetched": "2026-12-12T10:12:45+00:00",
-  "age_h": 4.5,
+  "age_h": 5.5,
   "status": "ok",
-  "window_he": "17:00-05:00 (שעון ישראל)",
-  "window_en": "17:00–05:00 (Israel time)",
+  "window_he": "18:00-06:00 (שעון ישראל)",
+  "window_en": "18:00–06:00 (Israel time)",
   "updated_he": "נקרא ב-12:12",
   "updated_en": "read at 12:12",
   "climatology": true
