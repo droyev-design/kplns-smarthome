@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-15T00:12:43+00:00",
+ "generated": "2026-12-15T01:12:28+00:00",
  "history": [
-  {
-   "t": 1796688764,
-   "il": 0,
-   "ir": 0,
-   "deg": 0
-  },
-  {
-   "t": 1796690556,
-   "il": 0,
-   "ir": 0,
-   "deg": 0
-  },
   {
    "t": 1796692396,
    "il": 0,
@@ -2022,6 +2010,18 @@
    "il": 0,
    "ir": 0,
    "deg": 1
+  },
+  {
+   "t": 1797295349,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
+  },
+  {
+   "t": 1797297148,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
   }
  ],
  "indices": [
@@ -2095,8 +2095,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "28 מטוסים אזרחיים באזור",
-     "value_en": "28 civil aircraft in the area",
+     "value": "34 מטוסים אזרחיים באזור",
+     "value_en": "34 civil aircraft in the area",
      "range": "28–66",
      "threshold_now": "פחות מ-16 מטוסים",
      "threshold_now_en": "<16 aircraft",
@@ -2126,8 +2126,8 @@
      "partial_why_en": "traffic too thin to judge — median 4 below 5",
      "reason": "",
      "reason_en": "",
-     "value": "4 מטוסים מעל ירדן",
-     "value_en": "4 aircraft over Jordan",
+     "value": "6 מטוסים מעל ירדן",
+     "value_en": "6 aircraft over Jordan",
      "range": "1–7",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2219,9 +2219,9 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "6.8% מהמטוסים דיווחו על שיבוש GPS ב-2026-12-13 (נגזר מתעופה)",
-     "value_en": "6.8% of aircraft reported degraded GPS on 2026-12-13 (aviation-derived)",
-     "range": "0.9%–4.8%",
+     "value": "1.4% מהמטוסים דיווחו על שיבוש GPS ב-2026-12-14 (נגזר מתעופה)",
+     "value_en": "1.4% of aircraft reported degraded GPS on 2026-12-14 (aviation-derived)",
+     "range": "0.9%–5.3%",
      "threshold_now": "12.0% ומעלה",
      "threshold_now_en": "≥12.0%",
      "watch": "",
@@ -2281,11 +2281,11 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "ברנט $84.4 · דולר 3.31 ₪",
-     "value_en": "Brent $84.4 · USD 3.31 ILS",
+     "value": "ברנט $84.3 · דולר 3.31 ₪",
+     "value_en": "Brent $84.3 · USD 3.31 ILS",
      "range": "",
-     "threshold_now": "ברנט $89.9 ומעלה · דולר 3.43 ₪ ומעלה",
-     "threshold_now_en": "Brent ≥$89.9 · USD/ILS ≥3.43",
+     "threshold_now": "ברנט $90.1 ומעלה · דולר 3.43 ₪ ומעלה",
+     "threshold_now_en": "Brent ≥$90.1 · USD/ILS ≥3.43",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2498,8 +2498,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "קישוריות תקינה: merit-nt 26 מול חציון 27 (×0.97) · ping-slash24 ×1.01 · Google ×1.03 מהתחזית · 41,402 מסלולי BGP (תצוגה בלבד)",
-     "value_en": "Connectivity normal: merit-nt 26 vs a median of 27 (0.97x) · ping-slash24 1.01x · Google 1.03x its forecast · 41,402 BGP routes (display only)",
+     "value": "קישוריות תקינה: merit-nt 29 מול חציון 27 (×1.05) · ping-slash24 ×1.01 · Google ×1.03 מהתחזית · 41,408 מסלולי BGP (תצוגה בלבד)",
+     "value_en": "Connectivity normal: merit-nt 29 vs a median of 27 (1.05x) · ping-slash24 1.01x · Google 1.03x its forecast · 41,408 BGP routes (display only)",
      "range": "24–44",
      "threshold_now": "merit-nt פחות מ-14 · ping-slash24 פחות מ-9,143 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
      "threshold_now_en": "merit-nt <14 · ping-slash24 <9,143 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
@@ -2529,8 +2529,8 @@
      "partial_why_en": "reduced satellite coverage — running on NOAA20 + NOAA21 only; SNPP (data ends 2026-11-02) dropped as stale. Fewer passes means events can be missed; compared only with days measured by the same satellites",
      "reason": "",
      "reason_en": "",
-     "value": "0 מוקדים תרמיים חדשים ב-2026-12-14 (מתוך 943 זיהויים גולמיים מ-2 לוויינים, כולל שרפות ותעשייה)",
-     "value_en": "0 new thermal hotspots on 2026-12-14 (out of 943 raw detections from 2 satellites, incl. wildfires and industry)",
+     "value": "0 מוקדים תרמיים חדשים ב-2026-12-14 (מתוך 946 זיהויים גולמיים מ-2 לוויינים, כולל שרפות ותעשייה)",
+     "value_en": "0 new thermal hotspots on 2026-12-14 (out of 946 raw detections from 2 satellites, incl. wildfires and industry)",
      "range": "0–2",
      "threshold_now": "יותר מ-5 מוקדים",
      "threshold_now_en": ">5 hotspots",
@@ -2560,15 +2560,15 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "5.4% מהמטוסים דיווחו על שיבוש GPS ב-2026-12-13 (נגזר מתעופה)",
-     "value_en": "5.4% of aircraft reported degraded GPS on 2026-12-13 (aviation-derived)",
+     "value": "4.9% מהמטוסים דיווחו על שיבוש GPS ב-2026-12-14 (נגזר מתעופה)",
+     "value_en": "4.9% of aircraft reported degraded GPS on 2026-12-14 (aviation-derived)",
      "range": "4.0%–15.6%",
      "threshold_now": "22.9% ומעלה",
      "threshold_now_en": "≥22.9%",
      "watch": "",
      "watch_en": "",
-     "anchor": "📈 מצב: 12 מתוך 14 הימים האחרונים מעל העוגן המוצהר (5.0%), 12 מהם ברצף. אינו מצביע. העוגן נמדד בתוך המלחמה.",
-     "anchor_en": "📈 State: 12 of the last 14 days at or above the declared anchor (5.0%), the last 12 of them consecutively. Casts no vote. The anchor was measured inside the war."
+     "anchor": "📈 מצב: 12 מתוך 14 הימים האחרונים מעל העוגן המוצהר (5.0%), אך לא ביום האחרון שנשמר. אינו מצביע. העוגן נמדד בתוך המלחמה.",
+     "anchor_en": "📈 State: 12 of the last 14 days at or above the declared anchor (5.0%), but not on the most recent stored day. Casts no vote. The anchor was measured inside the war."
     },
     {
      "key": "us_mil_air",
@@ -2622,11 +2622,11 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "ברנט $84.4 · דולר 3.31 ₪",
-     "value_en": "Brent $84.4 · USD 3.31 ILS",
+     "value": "ברנט $84.3 · דולר 3.31 ₪",
+     "value_en": "Brent $84.3 · USD 3.31 ILS",
      "range": "",
-     "threshold_now": "ברנט $89.9 ומעלה · דולר 3.43 ₪ ומעלה",
-     "threshold_now_en": "Brent ≥$89.9 · USD/ILS ≥3.43",
+     "threshold_now": "ברנט $90.1 ומעלה · דולר 3.43 ₪ ומעלה",
+     "threshold_now_en": "Brent ≥$90.1 · USD/ILS ≥3.43",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2715,8 +2715,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "101 חיישנים מחוברים באיראן (חציון 97; בקרה — ישראל 41)",
-     "value_en": "101 probes connected in Iran (median 97; control — Israel 41)",
+     "value": "100 חיישנים מחוברים באיראן (חציון 98; בקרה — ישראל 41)",
+     "value_en": "100 probes connected in Iran (median 98; control — Israel 41)",
      "range": "89–104",
      "threshold_now": "פחות מ-49 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<49 connected probes, on 2 consecutive checks",
@@ -2826,8 +2826,8 @@
    "context_lit_names": [],
    "context_lit_names_en": [],
    "ratchets": [],
-   "standing": "📈 מצב עומד (אינו רמה): 4 משפחות מעוגנות במדד הזה צברו מספיק ימים כדי לדווח, ואחת מהן (שיבוש GPS — מצר הורמוז) חוצה את העוגן המוצהר שלה ביום האחרון שנשמר. הספירה הגבוהה ביותר באוגר: שיבוש GPS — מצר הורמוז · 12 מתוך 14 הימים האחרונים מעל העוגן המוצהר (5.0%), 12 מהם ברצף. אינו מצביע; כל העוגנים נמדדו בתוך המלחמה.",
-   "standing_en": "📈 Standing state (not a level): 4 anchored families on this index have enough stored days to report, and one of them is past its declared anchor on the most recent stored day. Longest-running: GPS interference — Strait of Hormuz · 12 of the last 14 days at or above the declared anchor (5.0%), the last 12 of them consecutively. Casts no vote; every anchor was measured inside the war.",
+   "standing": "📈 מצב עומד (אינו רמה): 4 משפחות מעוגנות במדד הזה צברו מספיק ימים כדי לדווח, ואף אחת מהן אינה חוצה את העוגן המוצהר שלה ביום האחרון שנשמר. הספירה הגבוהה ביותר באוגר: שיבוש GPS — מצר הורמוז · 12 מתוך 14 הימים האחרונים מעל העוגן המוצהר (5.0%), אך לא ביום האחרון שנשמר. אינו מצביע; כל העוגנים נמדדו בתוך המלחמה.",
+   "standing_en": "📈 Standing state (not a level): 4 anchored families on this index have enough stored days to report, and none of them is past its declared anchor on the most recent stored day. Longest-running: GPS interference — Strait of Hormuz · 12 of the last 14 days at or above the declared anchor (5.0%), but not on the most recent stored day. Casts no vote; every anchor was measured inside the war.",
    "standing_risk": "🎲 סיכון יומי עומד: שוק הניבוי לא נקרא בריצה האחרונה, ולכן אין מספר עדכני — ומספר ישן לא יוצג במכוון. היעדר מספר אינו אישור שהכול בסדר.",
    "standing_risk_en": "🎲 Standing daily risk: the prediction market was not read in the last run, so there is no current figure — and a stale one is deliberately not shown. A missing figure is not an all-clear.",
    "unavailable": [
@@ -2853,15 +2853,15 @@
  "ratchets": [],
  "anchor_summary": {
   "families_reported": 7,
-  "families_on_anchor": 2,
-  "longest_streak_days": 12,
+  "families_on_anchor": 1,
+  "longest_streak_days": 2,
   "window_days": 14,
   "families_anchored": 7,
   "min_days": 5,
   "top_family": "hormuz_gps",
   "top_days": 12,
   "top_window": 14,
-  "top_streak": 12
+  "top_streak": 0
  },
  "degraded": [
   "שוק ניבוי — הפסקת האש (Polymarket)"
@@ -2877,7 +2877,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2026-12-15T00:12:43+00:00",
+  "generated": "2026-12-15T01:12:28+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2889,84 +2889,84 @@
     "key": "iran",
     "label_he": "איראן",
     "label_en": "Iran",
-    "cloud": 55,
+    "cloud": 51,
     "cat": "partly",
     "cat_he": "מעונן חלקית",
     "cat_en": "partly cloudy",
     "cat_he_pl": "מעוננים חלקית",
     "cat_en_pl": "partly cloudy",
-    "clim_pct": 53,
+    "clim_pct": 54,
     "n": 5,
     "points": [
      {
       "he": "טהרן",
       "en": "Tehran",
-      "cloud": 80,
-      "cat": "cloudy"
+      "cloud": 64,
+      "cat": "partly"
      },
      {
       "he": "איספהאן",
       "en": "Isfahan",
-      "cloud": 48,
+      "cloud": 49,
       "cat": "partly"
      },
      {
       "he": "נתנז/פורדו",
       "en": "Natanz/Fordow",
-      "cloud": 69,
-      "cat": "partly"
+      "cloud": 72,
+      "cat": "cloudy"
      },
      {
       "he": "תבריז",
       "en": "Tabriz",
-      "cloud": 6,
+      "cloud": 4,
       "cat": "clear"
      },
      {
       "he": "כרמנשאה",
       "en": "Kermanshah",
-      "cloud": 74,
-      "cat": "cloudy"
+      "cloud": 67,
+      "cat": "partly"
      }
     ],
-    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 55% · בעונה זו כ-53% מהחלונות המקבילים היו מעוננים חלקית",
-    "text_en": "Iran: partly cloudy · mean cloud cover 55% · this season ~53% of comparable 12-hour windows were partly cloudy",
-    "pts_he": "טהרן 80% · איספהאן 48% · נתנז/פורדו 69% · תבריז 6% · כרמנשאה 74%",
-    "pts_en": "Tehran 80% · Isfahan 48% · Natanz/Fordow 69% · Tabriz 6% · Kermanshah 74%"
+    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 51% · בעונה זו כ-54% מהחלונות המקבילים היו מעוננים חלקית",
+    "text_en": "Iran: partly cloudy · mean cloud cover 51% · this season ~54% of comparable 12-hour windows were partly cloudy",
+    "pts_he": "טהרן 64% · איספהאן 49% · נתנז/פורדו 72% · תבריז 4% · כרמנשאה 67%",
+    "pts_en": "Tehran 64% · Isfahan 49% · Natanz/Fordow 72% · Tabriz 4% · Kermanshah 67%"
    },
    {
     "key": "israel",
     "label_he": "ישראל",
     "label_en": "Israel",
-    "cloud": 73,
+    "cloud": 84,
     "cat": "cloudy",
     "cat_he": "מעונן",
     "cat_en": "cloudy",
     "cat_he_pl": "מעוננים",
     "cat_en_pl": "cloudy",
-    "clim_pct": 25,
+    "clim_pct": 24,
     "n": 1,
     "points": [
      {
       "he": "תל אביב",
       "en": "Tel Aviv",
-      "cloud": 73,
+      "cloud": 84,
       "cat": "cloudy"
      }
     ],
-    "text_he": "ישראל: מעונן · עננות ממוצעת 73% · בעונה זו כ-25% מהחלונות המקבילים היו מעוננים",
-    "text_en": "Israel: cloudy · mean cloud cover 73% · this season ~25% of comparable 12-hour windows were cloudy",
+    "text_he": "ישראל: מעונן · עננות ממוצעת 84% · בעונה זו כ-24% מהחלונות המקבילים היו מעוננים",
+    "text_en": "Israel: cloudy · mean cloud cover 84% · this season ~24% of comparable 12-hour windows were cloudy",
     "pts_he": "",
     "pts_en": ""
    }
   ],
-  "fetched": "2026-12-14T18:42:58+00:00",
-  "age_h": 5.5,
+  "fetched": "2026-12-15T01:12:28+00:00",
+  "age_h": 0.0,
   "status": "ok",
-  "window_he": "03:00-15:00 (שעון ישראל)",
-  "window_en": "03:00–15:00 (Israel time)",
-  "updated_he": "נקרא ב-20:42",
-  "updated_en": "read at 20:42",
+  "window_he": "04:00-16:00 (שעון ישראל)",
+  "window_en": "04:00–16:00 (Israel time)",
+  "updated_he": "נקרא ב-03:12",
+  "updated_en": "read at 03:12",
   "climatology": true
  },
  "manual_override": {
