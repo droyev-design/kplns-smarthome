@@ -1,12 +1,6 @@
 {
- "generated": "2026-12-18T19:13:12+00:00",
+ "generated": "2026-12-18T19:44:00+00:00",
  "history": [
-  {
-   "t": 1797016618,
-   "il": 0,
-   "ir": 0,
-   "deg": 3
-  },
   {
    "t": 1797018408,
    "il": 0,
@@ -2022,6 +2016,12 @@
    "il": 0,
    "ir": 0,
    "deg": 1
+  },
+  {
+   "t": 1797623040,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
   }
  ],
  "indices": [
@@ -2095,8 +2095,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "18 מטוסים אזרחיים באזור",
-     "value_en": "18 civil aircraft in the area",
+     "value": "22 מטוסים אזרחיים באזור",
+     "value_en": "22 civil aircraft in the area",
      "range": "32–70",
      "threshold_now": "פחות מ-17 מטוסים",
      "threshold_now_en": "<17 aircraft",
@@ -2126,8 +2126,8 @@
      "partial_why_en": "traffic too thin to judge — median 4 below 5",
      "reason": "",
      "reason_en": "",
-     "value": "4 מטוסים מעל ירדן",
-     "value_en": "4 aircraft over Jordan",
+     "value": "3 מטוסים מעל ירדן",
+     "value_en": "3 aircraft over Jordan",
      "range": "1–7",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2281,8 +2281,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "ברנט $87.9 · דולר 3.32 ₪",
-     "value_en": "Brent $87.9 · USD 3.32 ILS",
+     "value": "ברנט $87.8 · דולר 3.32 ₪",
+     "value_en": "Brent $87.8 · USD 3.32 ILS",
      "range": "",
      "threshold_now": "ברנט $94.1 ומעלה · דולר 3.46 ₪ ומעלה",
      "threshold_now_en": "Brent ≥$94.1 · USD/ILS ≥3.46",
@@ -2499,8 +2499,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "קישוריות תקינה: merit-nt 28 מול חציון 26 (×1.08) · ping-slash24 ×1.01 · Google ×1.01 מהתחזית · 41,414 מסלולי BGP (תצוגה בלבד)",
-     "value_en": "Connectivity normal: merit-nt 28 vs a median of 26 (1.08x) · ping-slash24 1.01x · Google 1.01x its forecast · 41,414 BGP routes (display only)",
+     "value": "קישוריות תקינה: merit-nt 28 מול חציון 26 (×1.08) · ping-slash24 ×1.01 · Google ×1.01 מהתחזית · 41,425 מסלולי BGP (תצוגה בלבד)",
+     "value_en": "Connectivity normal: merit-nt 28 vs a median of 26 (1.08x) · ping-slash24 1.01x · Google 1.01x its forecast · 41,425 BGP routes (display only)",
      "range": "23–33",
      "threshold_now": "merit-nt פחות מ-13 · ping-slash24 פחות מ-9,134 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
      "threshold_now_en": "merit-nt <13 · ping-slash24 <9,134 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
@@ -2623,8 +2623,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "ברנט $87.9 · דולר 3.32 ₪",
-     "value_en": "Brent $87.9 · USD 3.32 ILS",
+     "value": "ברנט $87.8 · דולר 3.32 ₪",
+     "value_en": "Brent $87.8 · USD 3.32 ILS",
      "range": "",
      "threshold_now": "ברנט $94.1 ומעלה · דולר 3.46 ₪ ומעלה",
      "threshold_now_en": "Brent ≥$94.1 · USD/ILS ≥3.46",
@@ -2879,7 +2879,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2026-12-18T19:13:12+00:00",
+  "generated": "2026-12-18T19:44:00+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2963,7 +2963,7 @@
    }
   ],
   "fetched": "2026-12-18T17:43:06+00:00",
-  "age_h": 1.5,
+  "age_h": 2.0,
   "status": "ok",
   "window_he": "22:00-10:00 (שעון ישראל)",
   "window_en": "22:00–10:00 (Israel time)",
