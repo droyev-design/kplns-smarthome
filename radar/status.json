@@ -1,12 +1,6 @@
 {
- "generated": "2026-12-20T15:43:25+00:00",
+ "generated": "2026-12-20T16:13:07+00:00",
  "history": [
-  {
-   "t": 1797176605,
-   "il": 0,
-   "ir": 0,
-   "deg": 2
-  },
   {
    "t": 1797178408,
    "il": 0,
@@ -2022,6 +2016,12 @@
    "il": 0,
    "ir": 0,
    "deg": 2
+  },
+  {
+   "t": 1797783187,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
   }
  ],
  "indices": [
@@ -2095,11 +2095,11 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "53 מטוסים אזרחיים באזור",
-     "value_en": "53 civil aircraft in the area",
+     "value": "48 מטוסים אזרחיים באזור",
+     "value_en": "48 civil aircraft in the area",
      "range": "28–68",
-     "threshold_now": "פחות מ-18 מטוסים",
-     "threshold_now_en": "<18 aircraft",
+     "threshold_now": "פחות מ-17 מטוסים",
+     "threshold_now_en": "<17 aircraft",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2250,8 +2250,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "3 מטוסים צבאיים באזור",
-     "value_en": "3 military aircraft in the area",
+     "value": "4 מטוסים צבאיים באזור",
+     "value_en": "4 military aircraft in the area",
      "range": "0–5",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
@@ -2499,11 +2499,11 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "קישוריות תקינה: merit-nt 53 מול חציון 29 (×1.82) · ping-slash24 ×1.01 · Google ×0.98 מהתחזית · 41,389 מסלולי BGP (תצוגה בלבד)",
-     "value_en": "Connectivity normal: merit-nt 53 vs a median of 29 (1.82x) · ping-slash24 1.01x · Google 0.98x its forecast · 41,389 BGP routes (display only)",
+     "value": "קישוריות תקינה: merit-nt 56 מול חציון 29 (×1.93) · ping-slash24 ×1.02 · Google ×1.00 מהתחזית · 41,387 מסלולי BGP (תצוגה בלבד)",
+     "value_en": "Connectivity normal: merit-nt 56 vs a median of 29 (1.93x) · ping-slash24 1.02x · Google 1.00x its forecast · 41,387 BGP routes (display only)",
      "range": "25–59",
-     "threshold_now": "merit-nt פחות מ-15 · ping-slash24 פחות מ-9,152 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
-     "threshold_now_en": "merit-nt <15 · ping-slash24 <9,152 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
+     "threshold_now": "merit-nt פחות מ-15 · ping-slash24 פחות מ-9,158 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
+     "threshold_now_en": "merit-nt <15 · ping-slash24 <9,158 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2524,14 +2524,14 @@
      "frozen": false,
      "frozen_hours": 0,
      "frozen_expired": false,
-     "ok": false,
-     "partial": false,
-     "partial_why": "",
-     "partial_why_en": "",
+     "ok": true,
+     "partial": true,
+     "partial_why": "כיסוי לוויני מופחת — פועל על NOAA20 + NOAA21 בלבד; SNPP (עד 2026-11-02) הושמט כי הנתונים שלו תקועים. פחות מעברים פירושו שאירועים עלולים לא להיקלט; ההשוואה היא רק מול ימים שנמדדו באותם לוויינים",
+     "partial_why_en": "reduced satellite coverage — running on NOAA20 + NOAA21 only; SNPP (data ends 2026-11-02) dropped as stale. Fewer passes means events can be missed; compared only with days measured by the same satellites",
      "reason": "",
      "reason_en": "",
-     "value": "",
-     "value_en": "",
+     "value": "0 מוקדים תרמיים חדשים ב-2026-12-19 (מתוך 1,588 זיהויים גולמיים מ-2 לוויינים, כולל שרפות ותעשייה)",
+     "value_en": "0 new thermal hotspots on 2026-12-19 (out of 1,588 raw detections from 2 satellites, incl. wildfires and industry)",
      "range": "0–2",
      "threshold_now": "יותר מ-5 מוקדים",
      "threshold_now_en": ">5 hotspots",
@@ -2592,8 +2592,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "3 מטוסים צבאיים באזור",
-     "value_en": "3 military aircraft in the area",
+     "value": "4 מטוסים צבאיים באזור",
+     "value_en": "4 military aircraft in the area",
      "range": "0–5",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
@@ -2717,8 +2717,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "104 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 41)",
-     "value_en": "104 probes connected in Iran (median 101; control — Israel 41)",
+     "value": "106 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 42)",
+     "value_en": "106 probes connected in Iran (median 101; control — Israel 42)",
      "range": "96–104",
      "threshold_now": "פחות מ-50 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<50 connected probes, on 2 consecutive checks",
@@ -2844,7 +2844,7 @@
    ]
   }
  ],
- "sources_ok": 17,
+ "sources_ok": 18,
  "sources_total": 19,
  "families_total": 19,
  "context_total": 12,
@@ -2866,18 +2866,20 @@
   "top_streak": 3
  },
  "degraded": [
-  "חריגות תרמיות מלוויין (NASA FIRMS)",
   "שוק ניבוי — הפסקת האש (Polymarket)"
  ],
  "degraded_en": [
-  "Satellite thermal anomalies (NASA FIRMS)",
   "Prediction market — the ceasefire (Polymarket)"
  ],
- "reduced": [],
- "reduced_en": [],
+ "reduced": [
+  "חריגות תרמיות מלוויין (NASA FIRMS): כיסוי לוויני מופחת — פועל על NOAA20 + NOAA21 בלבד; SNPP (עד 2026-11-02) הושמט כי הנתונים שלו תקועים. פחות מעברים פירושו שאירועים עלולים לא להיקלט; ההשוואה היא רק מול ימים שנמדדו באותם לוויינים"
+ ],
+ "reduced_en": [
+  "Satellite thermal anomalies (NASA FIRMS): reduced satellite coverage — running on NOAA20 + NOAA21 only; SNPP (data ends 2026-11-02) dropped as stale. Fewer passes means events can be missed; compared only with days measured by the same satellites"
+ ],
  "weather": {
   "voting": false,
-  "generated": "2026-12-20T15:43:25+00:00",
+  "generated": "2026-12-20T16:13:07+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2889,7 +2891,7 @@
     "key": "iran",
     "label_he": "איראן",
     "label_en": "Iran",
-    "cloud": 30,
+    "cloud": 31,
     "cat": "partly",
     "cat_he": "מעונן חלקית",
     "cat_en": "partly cloudy",
@@ -2919,20 +2921,20 @@
      {
       "he": "תבריז",
       "en": "Tabriz",
-      "cloud": 74,
+      "cloud": 81,
       "cat": "cloudy"
      },
      {
       "he": "כרמנשאה",
       "en": "Kermanshah",
-      "cloud": 75,
+      "cloud": 73,
       "cat": "cloudy"
      }
     ],
-    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 30% · בעונה זו כ-53% מהחלונות המקבילים היו מעוננים חלקית",
-    "text_en": "Iran: partly cloudy · mean cloud cover 30% · this season ~53% of comparable 12-hour windows were partly cloudy",
-    "pts_he": "טהרן 0% · איספהאן 0% · נתנז/פורדו 0% · תבריז 74% · כרמנשאה 75%",
-    "pts_en": "Tehran 0% · Isfahan 0% · Natanz/Fordow 0% · Tabriz 74% · Kermanshah 75%"
+    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 31% · בעונה זו כ-53% מהחלונות המקבילים היו מעוננים חלקית",
+    "text_en": "Iran: partly cloudy · mean cloud cover 31% · this season ~53% of comparable 12-hour windows were partly cloudy",
+    "pts_he": "טהרן 0% · איספהאן 0% · נתנז/פורדו 0% · תבריז 81% · כרמנשאה 73%",
+    "pts_en": "Tehran 0% · Isfahan 0% · Natanz/Fordow 0% · Tabriz 81% · Kermanshah 73%"
    },
    {
     "key": "israel",
@@ -2961,10 +2963,10 @@
    }
   ],
   "fetched": "2026-12-20T14:12:56+00:00",
-  "age_h": 1.5,
+  "age_h": 2.0,
   "status": "ok",
-  "window_he": "18:00-06:00 (שעון ישראל)",
-  "window_en": "18:00–06:00 (Israel time)",
+  "window_he": "19:00-07:00 (שעון ישראל)",
+  "window_en": "19:00–07:00 (Israel time)",
   "updated_he": "נקרא ב-16:12",
   "updated_en": "read at 16:12",
   "climatology": true
