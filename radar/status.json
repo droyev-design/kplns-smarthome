@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:12:43+00:00",
+ "generated": "2026-12-21T23:42:33+00:00",
  "history": [
   {
    "t": 1797291769,
@@ -2016,6 +2016,12 @@
    "il": 0,
    "ir": 0,
    "deg": 2
+  },
+  {
+   "t": 1797896553,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
   }
  ],
  "indices": [
@@ -2083,15 +2089,14 @@
      "frozen": false,
      "frozen_hours": 0,
      "frozen_expired": false,
-     "ok": false,
+     "ok": true,
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "",
-     "value_en": "",
-     "unread_code": "coverage_lost",
+     "value": "38 מטוסים אזרחיים באזור",
+     "value_en": "38 civil aircraft in the area",
      "range": "29–73",
      "threshold_now": "פחות מ-18 מטוסים",
      "threshold_now_en": "<18 aircraft",
@@ -2121,8 +2126,8 @@
      "partial_why_en": "traffic too thin to judge — median 4 below 5",
      "reason": "",
      "reason_en": "",
-     "value": "3 מטוסים מעל ירדן",
-     "value_en": "3 aircraft over Jordan",
+     "value": "6 מטוסים מעל ירדן",
+     "value_en": "6 aircraft over Jordan",
      "range": "2–7",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2245,8 +2250,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "0 מטוסים צבאיים באזור",
-     "value_en": "0 military aircraft in the area",
+     "value": "2 מטוסים צבאיים באזור",
+     "value_en": "2 military aircraft in the area",
      "range": "1–7",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
@@ -2339,8 +2344,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "20/100",
-     "value_en": "20/100",
+     "value": "21/100",
+     "value_en": "21/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2443,7 +2448,7 @@
      "anchor_en": ""
     }
    ],
-   "measurable_total": 3,
+   "measurable_total": 4,
    "lit_count": 0,
    "max_level": 3,
    "context_lit": 0,
@@ -2494,11 +2499,11 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "קישוריות מתחת לרגיל: merit-nt 23 מול חציון 30 (×0.76) · ping-slash24 ×1.00 · Google ×1.26 מהתחזית · 41,376 מסלולי BGP (תצוגה בלבד)",
-     "value_en": "Connectivity below normal: merit-nt 23 vs a median of 30 (0.76x) · ping-slash24 1.00x · Google 1.26x its forecast · 41,376 BGP routes (display only)",
+     "value": "קישוריות מתחת לרגיל: merit-nt 23 מול חציון 30 (×0.76) · ping-slash24 ×1.00 · Google ×1.42 מהתחזית · 41,377 מסלולי BGP (תצוגה בלבד)",
+     "value_en": "Connectivity below normal: merit-nt 23 vs a median of 30 (0.76x) · ping-slash24 1.00x · Google 1.42x its forecast · 41,377 BGP routes (display only)",
      "range": "24–59",
-     "threshold_now": "merit-nt פחות מ-15 · ping-slash24 פחות מ-9,163 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
-     "threshold_now_en": "merit-nt <15 · ping-slash24 <9,163 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
+     "threshold_now": "merit-nt פחות מ-15 · ping-slash24 פחות מ-9,162 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
+     "threshold_now_en": "merit-nt <15 · ping-slash24 <9,162 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2587,8 +2592,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "0 מטוסים צבאיים באזור",
-     "value_en": "0 military aircraft in the area",
+     "value": "2 מטוסים צבאיים באזור",
+     "value_en": "2 military aircraft in the area",
      "range": "1–7",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
@@ -2681,8 +2686,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "20/100",
-     "value_en": "20/100",
+     "value": "21/100",
+     "value_en": "21/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2712,8 +2717,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "104 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 41)",
-     "value_en": "104 probes connected in Iran (median 101; control — Israel 41)",
+     "value": "104 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 40)",
+     "value_en": "104 probes connected in Iran (median 101; control — Israel 40)",
      "range": "97–104",
      "threshold_now": "פחות מ-50 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<50 connected probes, on 2 consecutive checks",
@@ -2839,11 +2844,11 @@
    ]
   }
  ],
- "sources_ok": 17,
+ "sources_ok": 18,
  "sources_total": 19,
  "families_total": 19,
  "context_total": 12,
- "measurable_total": 6,
+ "measurable_total": 7,
  "unmeasurable_total": 3,
  "lit_count": 0,
  "context_lit": 0,
@@ -2861,11 +2866,9 @@
   "top_streak": 0
  },
  "degraded": [
-  "מרחב אווירי ישראל",
   "שוק ניבוי — הפסקת האש (Polymarket)"
  ],
  "degraded_en": [
-  "Israeli airspace",
   "Prediction market — the ceasefire (Polymarket)"
  ],
  "reduced": [
@@ -2876,7 +2879,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2026-12-21T23:12:43+00:00",
+  "generated": "2026-12-21T23:42:33+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2960,7 +2963,7 @@
    }
   ],
   "fetched": "2026-12-21T21:42:57+00:00",
-  "age_h": 1.5,
+  "age_h": 2.0,
   "status": "ok",
   "window_he": "02:00-14:00 (שעון ישראל)",
   "window_en": "02:00–14:00 (Israel time)",
