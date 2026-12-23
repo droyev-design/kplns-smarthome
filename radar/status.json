@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-23T21:43:12+00:00",
+ "generated": "2026-12-23T22:43:09+00:00",
  "history": [
-  {
-   "t": 1797459197,
-   "il": 0,
-   "ir": 0,
-   "deg": 1
-  },
-  {
-   "t": 1797460985,
-   "il": 0,
-   "ir": 0,
-   "deg": 1
-  },
   {
    "t": 1797462805,
    "il": 0,
@@ -2016,6 +2004,18 @@
    "il": 0,
    "ir": 0,
    "deg": 1
+  },
+  {
+   "t": 1798063992,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
+  },
+  {
+   "t": 1798065789,
+   "il": 0,
+   "ir": 0,
+   "deg": 1
   }
  ],
  "indices": [
@@ -2089,9 +2089,9 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "31 מטוסים אזרחיים באזור",
-     "value_en": "31 civil aircraft in the area",
-     "range": "27–70",
+     "value": "30 מטוסים אזרחיים באזור",
+     "value_en": "30 civil aircraft in the area",
+     "range": "28–70",
      "threshold_now": "פחות מ-16 מטוסים",
      "threshold_now_en": "<16 aircraft",
      "watch": "",
@@ -2120,8 +2120,8 @@
      "partial_why_en": "traffic too thin to judge — median 4 below 5",
      "reason": "",
      "reason_en": "",
-     "value": "6 מטוסים מעל ירדן",
-     "value_en": "6 aircraft over Jordan",
+     "value": "3 מטוסים מעל ירדן",
+     "value_en": "3 aircraft over Jordan",
      "range": "2–7",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2244,8 +2244,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "מטוס צבאי אחד באזור",
-     "value_en": "1 military aircraft in the area",
+     "value": "0 מטוסים צבאיים באזור",
+     "value_en": "0 military aircraft in the area",
      "range": "1–6",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
@@ -2400,8 +2400,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "המראות זרות 00:00–07:59: 58 היום (28 חברות), 60 מחר · אחרי מעבר ללוח החורף",
-     "value_en": "Foreign departures 00:00–07:59: 58 today (28 carriers), 60 tomorrow · after the winter-schedule change",
+     "value": "המראות זרות 00:00–07:59: 60 היום (29 חברות), 59 מחר · אחרי מעבר ללוח החורף",
+     "value_en": "Foreign departures 00:00–07:59: 60 today (29 carriers), 59 tomorrow · after the winter-schedule change",
      "range": "",
      "threshold_now": "נמדד ומוצג בלבד, לא הוחלט אם יהפוך לסמן מצביע",
      "threshold_now_en": "measured and displayed only, no decision on making it a voting indicator",
@@ -2431,8 +2431,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "0 מטוסי תדלוק, אין מטוסי מודיעין/התרעה באזור",
-     "value_en": "0 tankers + 0 ISR/AWACS aircraft in the Mediterranean and Middle East area",
+     "value": "0 מטוסי תדלוק, מטוס מודיעין/התרעה אחד באזור",
+     "value_en": "0 tankers + 1 ISR/AWACS aircraft in the Mediterranean and Middle East area",
      "range": "",
      "threshold_now": "נמדד ומוצג בלבד, לא הוחלט אם יהפוך לסמן מצביע",
      "threshold_now_en": "measured and displayed only, no decision on making it a voting indicator",
@@ -2493,11 +2493,11 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "קישוריות תקינה: merit-nt 29 מול חציון 30 (×0.97) · ping-slash24 ×1.00 · Google ×0.99 מהתחזית · 41,381 מסלולי BGP (תצוגה בלבד)",
-     "value_en": "Connectivity normal: merit-nt 29 vs a median of 30 (0.97x) · ping-slash24 1.00x · Google 0.99x its forecast · 41,381 BGP routes (display only)",
+     "value": "קישוריות תקינה: merit-nt 27 מול חציון 30 (×0.91) · ping-slash24 ×1.00 · Google ×1.06 מהתחזית · 41,376 מסלולי BGP (תצוגה בלבד)",
+     "value_en": "Connectivity normal: merit-nt 27 vs a median of 30 (0.91x) · ping-slash24 1.00x · Google 1.06x its forecast · 41,376 BGP routes (display only)",
      "range": "23–35",
-     "threshold_now": "merit-nt פחות מ-15 · ping-slash24 פחות מ-9,128 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
-     "threshold_now_en": "merit-nt <15 · ping-slash24 <9,128 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
+     "threshold_now": "merit-nt פחות מ-15 · ping-slash24 פחות מ-9,136 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
+     "threshold_now_en": "merit-nt <15 · ping-slash24 <9,136 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
      "watch": "",
      "watch_en": "",
      "anchor": "",
@@ -2586,8 +2586,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "מטוס צבאי אחד באזור",
-     "value_en": "1 military aircraft in the area",
+     "value": "0 מטוסים צבאיים באזור",
+     "value_en": "0 military aircraft in the area",
      "range": "1–6",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
@@ -2711,8 +2711,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "99 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 41)",
-     "value_en": "99 probes connected in Iran (median 101; control — Israel 41)",
+     "value": "101 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 41)",
+     "value_en": "101 probes connected in Iran (median 101; control — Israel 41)",
      "range": "96–104",
      "threshold_now": "פחות מ-50 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<50 connected probes, on 2 consecutive checks",
@@ -2804,8 +2804,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "0 מטוסי תדלוק, אין מטוסי מודיעין/התרעה באזור",
-     "value_en": "0 tankers + 0 ISR/AWACS aircraft in the Mediterranean and Middle East area",
+     "value": "0 מטוסי תדלוק, מטוס מודיעין/התרעה אחד באזור",
+     "value_en": "0 tankers + 1 ISR/AWACS aircraft in the Mediterranean and Middle East area",
      "range": "",
      "threshold_now": "נמדד ומוצג בלבד, לא הוחלט אם יהפוך לסמן מצביע",
      "threshold_now_en": "measured and displayed only, no decision on making it a voting indicator",
@@ -2873,7 +2873,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2026-12-23T21:43:12+00:00",
+  "generated": "2026-12-23T22:43:09+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2891,13 +2891,13 @@
     "cat_en": "clear",
     "cat_he_pl": "בהירים",
     "cat_en_pl": "clear",
-    "clim_pct": 30,
+    "clim_pct": 29,
     "n": 5,
     "points": [
      {
       "he": "טהרן",
       "en": "Tehran",
-      "cloud": 8,
+      "cloud": 4,
       "cat": "clear"
      },
      {
@@ -2925,10 +2925,10 @@
       "cat": "clear"
      }
     ],
-    "text_he": "איראן: בהיר · עננות ממוצעת 5% · בעונה זו כ-30% מהחלונות המקבילים היו בהירים",
-    "text_en": "Iran: clear · mean cloud cover 5% · this season ~30% of comparable 12-hour windows were clear",
-    "pts_he": "טהרן 8% · איספהאן 6% · נתנז/פורדו 14% · תבריז 0% · כרמנשאה 0%",
-    "pts_en": "Tehran 8% · Isfahan 6% · Natanz/Fordow 14% · Tabriz 0% · Kermanshah 0%"
+    "text_he": "איראן: בהיר · עננות ממוצעת 5% · בעונה זו כ-29% מהחלונות המקבילים היו בהירים",
+    "text_en": "Iran: clear · mean cloud cover 5% · this season ~29% of comparable 12-hour windows were clear",
+    "pts_he": "טהרן 4% · איספהאן 6% · נתנז/פורדו 14% · תבריז 0% · כרמנשאה 0%",
+    "pts_en": "Tehran 4% · Isfahan 6% · Natanz/Fordow 14% · Tabriz 0% · Kermanshah 0%"
    },
    {
     "key": "israel",
@@ -2957,10 +2957,10 @@
    }
   ],
   "fetched": "2026-12-23T17:13:13+00:00",
-  "age_h": 4.5,
+  "age_h": 5.5,
   "status": "ok",
-  "window_he": "00:00-12:00 (שעון ישראל)",
-  "window_en": "00:00–12:00 (Israel time)",
+  "window_he": "01:00-13:00 (שעון ישראל)",
+  "window_en": "01:00–13:00 (Israel time)",
   "updated_he": "נקרא ב-19:13",
   "updated_en": "read at 19:13",
   "climatology": true
