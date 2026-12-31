@@ -1,12 +1,6 @@
 {
- "generated": "2026-12-31T17:42:38+00:00",
+ "generated": "2026-12-31T18:12:33+00:00",
  "history": [
-  {
-   "t": 1798134173,
-   "il": 0,
-   "ir": 0,
-   "deg": 1
-  },
   {
    "t": 1798135984,
    "il": 0,
@@ -2022,6 +2016,12 @@
    "il": 0,
    "ir": 0,
    "deg": 0
+  },
+  {
+   "t": 1798740753,
+   "il": 0,
+   "ir": 0,
+   "deg": 0
   }
  ],
  "indices": [
@@ -2095,8 +2095,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "64 מטוסים אזרחיים באזור",
-     "value_en": "64 civil aircraft in the area",
+     "value": "68 מטוסים אזרחיים באזור",
+     "value_en": "68 civil aircraft in the area",
      "range": "32–75",
      "threshold_now": "פחות מ-18 מטוסים",
      "threshold_now_en": "<18 aircraft",
@@ -2301,7 +2301,7 @@
      "shared": true,
      "context": true,
      "daily": true,
-     "lit": false,
+     "lit": true,
      "recovering": false,
      "frozen": false,
      "frozen_hours": 0,
@@ -2310,10 +2310,10 @@
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
-     "reason": "",
-     "reason_en": "",
-     "value": "סיכון גלום לתקיפה 2.40% ליום (חוזה עד סוף 22.1.2027, מנורמל לאופק); קו הבסיס משלב כרגע יותר מחוזה אחד (אחרי גלגול)",
-     "value_en": "2.40%/day implied strike risk (contract to 2027-01-23, horizon-normalized); baseline currently spans more than one contract (post-roll)",
+     "reason": "קפיצה בסיכון הגלום בשוק הניבוי: 2.59% ליום מול חציון 0.85% ליום (Israel x Iran ceasefire continues through January 22, 2027?)",
+     "reason_en": "Prediction-market implied risk jumped: 2.59%/day vs a median of 0.85%/day (Israel x Iran ceasefire continues through January 22, 2027?)",
+     "value": "סיכון גלום לתקיפה 2.59% ליום (חוזה עד סוף 22.1.2027, מנורמל לאופק); קו הבסיס משלב כרגע יותר מחוזה אחד (אחרי גלגול)",
+     "value_en": "2.59%/day implied strike risk (contract to 2027-01-23, horizon-normalized); baseline currently spans more than one contract (post-roll)",
      "range": "0.62%–1.12%",
      "threshold_now": "2.54% ליום ומעלה",
      "threshold_now_en": "≥2.54%/day",
@@ -2343,8 +2343,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "31/100",
-     "value_en": "31/100",
+     "value": "32/100",
+     "value_en": "32/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2450,14 +2450,18 @@
    "measurable_total": 4,
    "lit_count": 0,
    "max_level": 3,
-   "context_lit": 0,
-   "context_lit_names": [],
-   "context_lit_names_en": [],
+   "context_lit": 1,
+   "context_lit_names": [
+    "שוק ניבוי — הפסקת האש (Polymarket)"
+   ],
+   "context_lit_names_en": [
+    "Prediction market — the ceasefire (Polymarket)"
+   ],
    "ratchets": [],
    "standing": "📈 מצב עומד (אינו רמה): אף אחד מ-4 הסמנים לא עבר אתמול את מספר הייחוס הקבוע שלו. הכי הרבה ימים: מרחב אווירי ירדן · 1 מתוך 14 הימים האחרונים מתחת למספר הייחוס (3), אך לא ביום האחרון שנשמר. אינו מצביע; מספרי הייחוס נמדדו בתוך המלחמה.",
    "standing_en": "📈 Standing state (not a level): 0 of 4 indicators were past their fixed reference number on the last stored day. Most days: Jordanian airspace · 1 of the last 14 days at or below the reference number (3), but not on the most recent stored day. Casts no vote; the reference numbers were measured inside the war.",
-   "standing_risk": "🎲 סיכון יומי עומד: 2.40% ליום. זו הסתברות גלומה מהשוק — כסף אמיתי ב-Polymarket — ולא תחזית של הדף הזה ולא מדידת חיישן. היא נגזרת מחוזה פתוח אחד, ⁦\"Israel x Iran ceasefire continues through January 22, 2027?\"⁩, שמוכרע לפי תקיפה אווירית או טילית של צד אחד בשני: מחירו מגלם 42% לתקיפה כזו עד סוף 22.1.2027, ונותרו לו 22 ימים. המספר המתפרסם הוא הקצב היומי ולא מחיר החוזה: מחיר חוזה יורד מעצמו ככל שמועד הפקיעה מתקרב, גם כשדבר לא השתנה, ולכן רק הקצב היומי בר-השוואה משבוע לשבוע. אינו מצביע.",
-   "standing_risk_en": "🎲 Standing daily risk: 2.40%/day. This is a MARKET-IMPLIED probability — real money on Polymarket — not a forecast by this page and not a sensor reading. It comes from one open contract, \"Israel x Iran ceasefire continues through January 22, 2027?\", which resolves on an air or missile strike by either side against the other: its price implies a 42% chance of such a strike before 2027-01-23, with 22 days left to run. The figure published is the PER-DAY rate, not the contract price: a contract price falls on its own as expiry approaches even when nothing has changed, so only the daily rate is comparable from one week to the next. Casts no vote."
+   "standing_risk": "🎲 סיכון יומי עומד: 2.59% ליום. זו הסתברות גלומה מהשוק — כסף אמיתי ב-Polymarket — ולא תחזית של הדף הזה ולא מדידת חיישן. היא נגזרת מחוזה פתוח אחד, ⁦\"Israel x Iran ceasefire continues through January 22, 2027?\"⁩, שמוכרע לפי תקיפה אווירית או טילית של צד אחד בשני: מחירו מגלם 44% לתקיפה כזו עד סוף 22.1.2027, ונותרו לו 22 ימים. המספר המתפרסם הוא הקצב היומי ולא מחיר החוזה: מחיר חוזה יורד מעצמו ככל שמועד הפקיעה מתקרב, גם כשדבר לא השתנה, ולכן רק הקצב היומי בר-השוואה משבוע לשבוע. אינו מצביע.",
+   "standing_risk_en": "🎲 Standing daily risk: 2.59%/day. This is a MARKET-IMPLIED probability — real money on Polymarket — not a forecast by this page and not a sensor reading. It comes from one open contract, \"Israel x Iran ceasefire continues through January 22, 2027?\", which resolves on an air or missile strike by either side against the other: its price implies a 44% chance of such a strike before 2027-01-23, with 22 days left to run. The figure published is the PER-DAY rate, not the contract price: a contract price falls on its own as expiry approaches even when nothing has changed, so only the daily rate is comparable from one week to the next. Casts no vote."
   },
   {
    "key": "ir",
@@ -2498,8 +2502,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "קישוריות תקינה: merit-nt 29 מול חציון 29 (×1.03) · ping-slash24 ×1.00 · Google ×1.00 מהתחזית · 41,425 מסלולי BGP (תצוגה בלבד)",
-     "value_en": "Connectivity normal: merit-nt 29 vs a median of 29 (1.03x) · ping-slash24 1.00x · Google 1.00x its forecast · 41,425 BGP routes (display only)",
+     "value": "קישוריות תקינה: merit-nt 29 מול חציון 29 (×1.01) · ping-slash24 ×1.01 · Google ×0.98 מהתחזית · 41,425 מסלולי BGP (תצוגה בלבד)",
+     "value_en": "Connectivity normal: merit-nt 29 vs a median of 29 (1.01x) · ping-slash24 1.01x · Google 0.98x its forecast · 41,425 BGP routes (display only)",
      "range": "22–42",
      "threshold_now": "merit-nt פחות מ-14 · ping-slash24 פחות מ-9,186 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
      "threshold_now_en": "merit-nt <14 · ping-slash24 <9,186 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
@@ -2642,7 +2646,7 @@
      "shared": true,
      "context": true,
      "daily": true,
-     "lit": false,
+     "lit": true,
      "recovering": false,
      "frozen": false,
      "frozen_hours": 0,
@@ -2651,10 +2655,10 @@
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
-     "reason": "",
-     "reason_en": "",
-     "value": "סיכון גלום לתקיפה 2.40% ליום (חוזה עד סוף 22.1.2027, מנורמל לאופק); קו הבסיס משלב כרגע יותר מחוזה אחד (אחרי גלגול)",
-     "value_en": "2.40%/day implied strike risk (contract to 2027-01-23, horizon-normalized); baseline currently spans more than one contract (post-roll)",
+     "reason": "קפיצה בסיכון הגלום בשוק הניבוי: 2.59% ליום מול חציון 0.85% ליום (Israel x Iran ceasefire continues through January 22, 2027?)",
+     "reason_en": "Prediction-market implied risk jumped: 2.59%/day vs a median of 0.85%/day (Israel x Iran ceasefire continues through January 22, 2027?)",
+     "value": "סיכון גלום לתקיפה 2.59% ליום (חוזה עד סוף 22.1.2027, מנורמל לאופק); קו הבסיס משלב כרגע יותר מחוזה אחד (אחרי גלגול)",
+     "value_en": "2.59%/day implied strike risk (contract to 2027-01-23, horizon-normalized); baseline currently spans more than one contract (post-roll)",
      "range": "0.62%–1.12%",
      "threshold_now": "2.54% ליום ומעלה",
      "threshold_now_en": "≥2.54%/day",
@@ -2684,8 +2688,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "31/100",
-     "value_en": "31/100",
+     "value": "32/100",
+     "value_en": "32/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2715,8 +2719,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "95 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 43)",
-     "value_en": "95 probes connected in Iran (median 101; control — Israel 43)",
+     "value": "100 חיישנים מחוברים באיראן (חציון 101; בקרה — ישראל 43)",
+     "value_en": "100 probes connected in Iran (median 101; control — Israel 43)",
      "range": "95–104",
      "threshold_now": "פחות מ-50 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<50 connected probes, on 2 consecutive checks",
@@ -2822,14 +2826,18 @@
    "measurable_total": 3,
    "lit_count": 0,
    "max_level": 2,
-   "context_lit": 0,
-   "context_lit_names": [],
-   "context_lit_names_en": [],
+   "context_lit": 1,
+   "context_lit_names": [
+    "שוק ניבוי — הפסקת האש (Polymarket)"
+   ],
+   "context_lit_names_en": [
+    "Prediction market — the ceasefire (Polymarket)"
+   ],
    "ratchets": [],
    "standing": "📈 מצב עומד (אינו רמה): סמן אחד מתוך 4 (שיבוש GPS — מצר הורמוז) עבר ביום האחרון שנשמר את מספר הייחוס הקבוע שלו. הכי הרבה ימים: שיבוש GPS — מצר הורמוז · 12 מתוך 14 הימים האחרונים מעל מספר הייחוס (5.0%), כולל היום האחרון שנשמר. אינו מצביע; מספרי הייחוס נמדדו בתוך המלחמה.",
    "standing_en": "📈 Standing state (not a level): 1 of 4 indicators (GPS interference — Strait of Hormuz) was past its fixed reference number on the last stored day. Most days: GPS interference — Strait of Hormuz · 12 of the last 14 days at or above the reference number (5.0%), including the most recent stored day. Casts no vote; the reference numbers were measured inside the war.",
-   "standing_risk": "🎲 סיכון יומי עומד: 2.40% ליום. זו הסתברות גלומה מהשוק — כסף אמיתי ב-Polymarket — ולא תחזית של הדף הזה ולא מדידת חיישן. היא נגזרת מחוזה פתוח אחד, ⁦\"Israel x Iran ceasefire continues through January 22, 2027?\"⁩, שמוכרע לפי תקיפה אווירית או טילית של צד אחד בשני: מחירו מגלם 42% לתקיפה כזו עד סוף 22.1.2027, ונותרו לו 22 ימים. המספר המתפרסם הוא הקצב היומי ולא מחיר החוזה: מחיר חוזה יורד מעצמו ככל שמועד הפקיעה מתקרב, גם כשדבר לא השתנה, ולכן רק הקצב היומי בר-השוואה משבוע לשבוע. אינו מצביע.",
-   "standing_risk_en": "🎲 Standing daily risk: 2.40%/day. This is a MARKET-IMPLIED probability — real money on Polymarket — not a forecast by this page and not a sensor reading. It comes from one open contract, \"Israel x Iran ceasefire continues through January 22, 2027?\", which resolves on an air or missile strike by either side against the other: its price implies a 42% chance of such a strike before 2027-01-23, with 22 days left to run. The figure published is the PER-DAY rate, not the contract price: a contract price falls on its own as expiry approaches even when nothing has changed, so only the daily rate is comparable from one week to the next. Casts no vote.",
+   "standing_risk": "🎲 סיכון יומי עומד: 2.59% ליום. זו הסתברות גלומה מהשוק — כסף אמיתי ב-Polymarket — ולא תחזית של הדף הזה ולא מדידת חיישן. היא נגזרת מחוזה פתוח אחד, ⁦\"Israel x Iran ceasefire continues through January 22, 2027?\"⁩, שמוכרע לפי תקיפה אווירית או טילית של צד אחד בשני: מחירו מגלם 44% לתקיפה כזו עד סוף 22.1.2027, ונותרו לו 22 ימים. המספר המתפרסם הוא הקצב היומי ולא מחיר החוזה: מחיר חוזה יורד מעצמו ככל שמועד הפקיעה מתקרב, גם כשדבר לא השתנה, ולכן רק הקצב היומי בר-השוואה משבוע לשבוע. אינו מצביע.",
+   "standing_risk_en": "🎲 Standing daily risk: 2.59%/day. This is a MARKET-IMPLIED probability — real money on Polymarket — not a forecast by this page and not a sensor reading. It comes from one open contract, \"Israel x Iran ceasefire continues through January 22, 2027?\", which resolves on an air or missile strike by either side against the other: its price implies a 44% chance of such a strike before 2027-01-23, with 22 days left to run. The figure published is the PER-DAY rate, not the contract price: a contract price falls on its own as expiry approaches even when nothing has changed, so only the daily rate is comparable from one week to the next. Casts no vote.",
    "unavailable": [
     "אין כיסוי מקלטי ADS-B מעל איראן — לא ניתן למדוד",
     "הודעות NOTAM לישראל, לאיראן, לירדן ולאזור — כל הערוצים החינמיים שנבדקו חסומים מהשרת, ושרתי ה-AIS של ירדן (carc.jo) אינם נפתרים ב-DNS — לא ניתן למדוד. (NOTAM ישראליים נקראו בין 1.9.2026 ל-10.11.2026; מאז הגנת הבוטים של רשות שדות התעופה חוסמת את השרת)",
@@ -2849,7 +2857,7 @@
  "measurable_total": 7,
  "unmeasurable_total": 3,
  "lit_count": 0,
- "context_lit": 0,
+ "context_lit": 1,
  "ratchets": [],
  "anchor_summary": {
   "families_reported": 7,
@@ -2873,7 +2881,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2026-12-31T17:42:38+00:00",
+  "generated": "2026-12-31T18:12:33+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2885,7 +2893,7 @@
     "key": "iran",
     "label_he": "איראן",
     "label_en": "Iran",
-    "cloud": 71,
+    "cloud": 73,
     "cat": "cloudy",
     "cat_he": "מעונן",
     "cat_en": "cloudy",
@@ -2897,70 +2905,70 @@
      {
       "he": "טהרן",
       "en": "Tehran",
-      "cloud": 87,
+      "cloud": 89,
       "cat": "cloudy"
      },
      {
       "he": "איספהאן",
       "en": "Isfahan",
-      "cloud": 65,
-      "cat": "partly"
+      "cloud": 73,
+      "cat": "cloudy"
      },
      {
       "he": "נתנז/פורדו",
       "en": "Natanz/Fordow",
-      "cloud": 96,
+      "cloud": 99,
       "cat": "cloudy"
      },
      {
       "he": "תבריז",
       "en": "Tabriz",
-      "cloud": 94,
+      "cloud": 92,
       "cat": "cloudy"
      },
      {
       "he": "כרמנשאה",
       "en": "Kermanshah",
-      "cloud": 13,
+      "cloud": 11,
       "cat": "clear"
      }
     ],
-    "text_he": "איראן: מעונן · עננות ממוצעת 71% · בעונה זו כ-18% מהחלונות המקבילים היו מעוננים",
-    "text_en": "Iran: cloudy · mean cloud cover 71% · this season ~18% of comparable 12-hour windows were cloudy",
-    "pts_he": "טהרן 87% · איספהאן 65% · נתנז/פורדו 96% · תבריז 94% · כרמנשאה 13%",
-    "pts_en": "Tehran 87% · Isfahan 65% · Natanz/Fordow 96% · Tabriz 94% · Kermanshah 13%"
+    "text_he": "איראן: מעונן · עננות ממוצעת 73% · בעונה זו כ-18% מהחלונות המקבילים היו מעוננים",
+    "text_en": "Iran: cloudy · mean cloud cover 73% · this season ~18% of comparable 12-hour windows were cloudy",
+    "pts_he": "טהרן 89% · איספהאן 73% · נתנז/פורדו 99% · תבריז 92% · כרמנשאה 11%",
+    "pts_en": "Tehran 89% · Isfahan 73% · Natanz/Fordow 99% · Tabriz 92% · Kermanshah 11%"
    },
    {
     "key": "israel",
     "label_he": "ישראל",
     "label_en": "Israel",
-    "cloud": 58,
+    "cloud": 59,
     "cat": "partly",
     "cat_he": "מעונן חלקית",
     "cat_en": "partly cloudy",
     "cat_he_pl": "מעוננים חלקית",
     "cat_en_pl": "partly cloudy",
-    "clim_pct": 49,
+    "clim_pct": 47,
     "n": 1,
     "points": [
      {
       "he": "תל אביב",
       "en": "Tel Aviv",
-      "cloud": 58,
+      "cloud": 59,
       "cat": "partly"
      }
     ],
-    "text_he": "ישראל: מעונן חלקית · עננות ממוצעת 58% · בעונה זו כ-49% מהחלונות המקבילים היו מעוננים חלקית",
-    "text_en": "Israel: partly cloudy · mean cloud cover 58% · this season ~49% of comparable 12-hour windows were partly cloudy",
+    "text_he": "ישראל: מעונן חלקית · עננות ממוצעת 59% · בעונה זו כ-47% מהחלונות המקבילים היו מעוננים חלקית",
+    "text_en": "Israel: partly cloudy · mean cloud cover 59% · this season ~47% of comparable 12-hour windows were partly cloudy",
     "pts_he": "",
     "pts_en": ""
    }
   ],
   "fetched": "2026-12-31T13:12:48+00:00",
-  "age_h": 4.5,
+  "age_h": 5.0,
   "status": "ok",
-  "window_he": "20:00-08:00 (שעון ישראל)",
-  "window_en": "20:00–08:00 (Israel time)",
+  "window_he": "21:00-09:00 (שעון ישראל)",
+  "window_en": "21:00–09:00 (Israel time)",
   "updated_he": "נקרא ב-15:12",
   "updated_en": "read at 15:12",
   "climatology": true
