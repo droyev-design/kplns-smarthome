@@ -1,18 +1,6 @@
 {
- "generated": "2027-01-02T05:42:30+00:00",
+ "generated": "2027-01-02T06:42:44+00:00",
  "history": [
-  {
-   "t": 1798263764,
-   "il": 0,
-   "ir": 0,
-   "deg": 1
-  },
-  {
-   "t": 1798265559,
-   "il": 0,
-   "ir": 0,
-   "deg": 1
-  },
   {
    "t": 1798267393,
    "il": 0,
@@ -2022,6 +2010,18 @@
    "il": 3,
    "ir": 1,
    "deg": 2
+  },
+  {
+   "t": 1798870354,
+   "il": 3,
+   "ir": 1,
+   "deg": 2
+  },
+  {
+   "t": 1798872164,
+   "il": 3,
+   "ir": 1,
+   "deg": 2
   }
  ],
  "indices": [
@@ -2064,7 +2064,7 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 5.5,
+     "frozen_hours": 6.5,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
@@ -2095,7 +2095,7 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 2.5,
+     "frozen_hours": 3.5,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
@@ -2188,7 +2188,7 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 3.0,
+     "frozen_hours": 4.0,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
@@ -2352,8 +2352,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "40/100",
-     "value_en": "40/100",
+     "value": "43/100",
+     "value_en": "43/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2414,8 +2414,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "המראות זרות 00:00–07:59: 8 היום (7 חברות), 52 מחר · אחרי מעבר ללוח החורף",
-     "value_en": "Foreign departures 00:00–07:59: 8 today (7 carriers), 52 tomorrow · after the winter-schedule change",
+     "value": "המראות זרות 00:00–07:59: 4 היום (3 חברות), 52 מחר · אחרי מעבר ללוח החורף",
+     "value_en": "Foreign departures 00:00–07:59: 4 today (3 carriers), 52 tomorrow · after the winter-schedule change",
      "range": "",
      "threshold_now": "נמדד ומוצג בלבד, לא הוחלט אם יהפוך לסמן מצביע",
      "threshold_now_en": "measured and displayed only, no decision on making it a voting indicator",
@@ -2504,16 +2504,16 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 4.5,
+     "frozen_hours": 5.5,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
-     "reason": "ירידה חדה בקישוריות (merit-nt): 2 מול חציון 26, וגם ping-slash24 ×0.04, Google ×0.28 מהתחזית",
-     "reason_en": "Sharp connectivity drop (merit-nt): 2 vs a median of 26, and ping-slash24 0.04x, Google 0.28x its forecast",
-     "value": "קישוריות מתחת לרגיל: merit-nt 2 מול חציון 26 (×0.08) · ping-slash24 ×0.04 · Google ×0.28 מהתחזית",
-     "value_en": "Connectivity below normal: merit-nt 2 vs a median of 26 (0.08x) · ping-slash24 0.04x · Google 0.28x its forecast",
+     "reason": "ירידה חדה בקישוריות (merit-nt): 2 מול חציון 26, וגם ping-slash24 ×0.04, Google ×0.21 מהתחזית",
+     "reason_en": "Sharp connectivity drop (merit-nt): 2 vs a median of 26, and ping-slash24 0.04x, Google 0.21x its forecast",
+     "value": "קישוריות מתחת לרגיל: merit-nt 2 מול חציון 26 (×0.07) · ping-slash24 ×0.04 · Google ×0.21 מהתחזית",
+     "value_en": "Connectivity below normal: merit-nt 2 vs a median of 26 (0.07x) · ping-slash24 0.04x · Google 0.21x its forecast",
      "range": "22–34",
      "threshold_now": "merit-nt פחות מ-13 · ping-slash24 פחות מ-9,178 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
      "threshold_now_en": "merit-nt <13 · ping-slash24 <9,178 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
@@ -2699,8 +2699,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "40/100",
-     "value_en": "40/100",
+     "value": "43/100",
+     "value_en": "43/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2722,16 +2722,16 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 4.0,
+     "frozen_hours": 5.0,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
-     "reason": "קריסה בבדיקות RIPE Atlas המחוברות באיראן: 37 מול חציון 100 (בקרה — ישראל 43, תקין)",
-     "reason_en": "Collapse in connected RIPE Atlas probes in Iran: 37 vs a median of 100 (control - Israel 43, normal)",
-     "value": "37 חיישנים מחוברים באיראן (חציון 100; בקרה — ישראל 43)",
-     "value_en": "37 probes connected in Iran (median 100; control — Israel 43)",
+     "reason": "קריסה בבדיקות RIPE Atlas המחוברות באיראן: 40 מול חציון 100 (בקרה — ישראל 43, תקין)",
+     "reason_en": "Collapse in connected RIPE Atlas probes in Iran: 40 vs a median of 100 (control - Israel 43, normal)",
+     "value": "40 חיישנים מחוברים באיראן (חציון 100; בקרה — ישראל 43)",
+     "value_en": "40 probes connected in Iran (median 100; control — Israel 43)",
      "range": "88–104",
      "threshold_now": "פחות מ-50 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<50 connected probes, on 2 consecutive checks",
@@ -2792,8 +2792,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "איסטנבול→טהרן היום: 6 מתוך 14 המראות בוטלו (5 חברות) — שיעור הבסיס גבוה גם ביום שקט",
-     "value_en": "Istanbul→Tehran today: 6 of 14 departures cancelled (5 carriers) — the base rate is high on a quiet day",
+     "value": "איסטנבול→טהרן היום: 10 מתוך 14 המראות בוטלו (7 חברות) — שיעור הבסיס גבוה גם ביום שקט",
+     "value_en": "Istanbul→Tehran today: 10 of 14 departures cancelled (7 carriers) — the base rate is high on a quiet day",
      "range": "",
      "threshold_now": "נמדד ומוצג בלבד, לא הוחלט אם יהפוך לסמן מצביע",
      "threshold_now_en": "measured and displayed only, no decision on making it a voting indicator",
@@ -2894,7 +2894,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2027-01-02T05:42:30+00:00",
+  "generated": "2027-01-02T06:42:44+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2912,13 +2912,13 @@
     "cat_en": "partly cloudy",
     "cat_he_pl": "מעוננים חלקית",
     "cat_en_pl": "partly cloudy",
-    "clim_pct": 55,
+    "clim_pct": 52,
     "n": 5,
     "points": [
      {
       "he": "טהרן",
       "en": "Tehran",
-      "cloud": 5,
+      "cloud": 4,
       "cat": "clear"
      },
      {
@@ -2930,26 +2930,26 @@
      {
       "he": "נתנז/פורדו",
       "en": "Natanz/Fordow",
-      "cloud": 41,
+      "cloud": 36,
       "cat": "partly"
      },
      {
       "he": "תבריז",
       "en": "Tabriz",
-      "cloud": 63,
+      "cloud": 68,
       "cat": "partly"
      },
      {
       "he": "כרמנשאה",
       "en": "Kermanshah",
-      "cloud": 0,
+      "cloud": 3,
       "cat": "clear"
      }
     ],
-    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 22% · בעונה זו כ-55% מהחלונות המקבילים היו מעוננים חלקית",
-    "text_en": "Iran: partly cloudy · mean cloud cover 22% · this season ~55% of comparable 12-hour windows were partly cloudy",
-    "pts_he": "טהרן 5% · איספהאן 0% · נתנז/פורדו 41% · תבריז 63% · כרמנשאה 0%",
-    "pts_en": "Tehran 5% · Isfahan 0% · Natanz/Fordow 41% · Tabriz 63% · Kermanshah 0%"
+    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 22% · בעונה זו כ-52% מהחלונות המקבילים היו מעוננים חלקית",
+    "text_en": "Iran: partly cloudy · mean cloud cover 22% · this season ~52% of comparable 12-hour windows were partly cloudy",
+    "pts_he": "טהרן 4% · איספהאן 0% · נתנז/פורדו 36% · תבריז 68% · כרמנשאה 3%",
+    "pts_en": "Tehran 4% · Isfahan 0% · Natanz/Fordow 36% · Tabriz 68% · Kermanshah 3%"
    },
    {
     "key": "israel",
@@ -2961,7 +2961,7 @@
     "cat_en": "cloudy",
     "cat_he_pl": "מעוננים",
     "cat_en_pl": "cloudy",
-    "clim_pct": 27,
+    "clim_pct": 26,
     "n": 1,
     "points": [
      {
@@ -2971,17 +2971,17 @@
       "cat": "cloudy"
      }
     ],
-    "text_he": "ישראל: מעונן · עננות ממוצעת 82% · בעונה זו כ-27% מהחלונות המקבילים היו מעוננים",
-    "text_en": "Israel: cloudy · mean cloud cover 82% · this season ~27% of comparable 12-hour windows were cloudy",
+    "text_he": "ישראל: מעונן · עננות ממוצעת 82% · בעונה זו כ-26% מהחלונות המקבילים היו מעוננים",
+    "text_en": "Israel: cloudy · mean cloud cover 82% · this season ~26% of comparable 12-hour windows were cloudy",
     "pts_he": "",
     "pts_en": ""
    }
   ],
   "fetched": "2027-01-02T03:12:49+00:00",
-  "age_h": 2.5,
+  "age_h": 3.5,
   "status": "ok",
-  "window_he": "08:00-20:00 (שעון ישראל)",
-  "window_en": "08:00–20:00 (Israel time)",
+  "window_he": "09:00-21:00 (שעון ישראל)",
+  "window_en": "09:00–21:00 (Israel time)",
   "updated_he": "נקרא ב-05:12",
   "updated_en": "read at 05:12",
   "climatology": true
