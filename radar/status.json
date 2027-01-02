@@ -1,18 +1,6 @@
 {
- "generated": "2027-01-02T07:42:48+00:00",
+ "generated": "2027-01-02T08:42:33+00:00",
  "history": [
-  {
-   "t": 1798270986,
-   "il": 0,
-   "ir": 0,
-   "deg": 1
-  },
-  {
-   "t": 1798272787,
-   "il": 0,
-   "ir": 0,
-   "deg": 1
-  },
   {
    "t": 1798274565,
    "il": 0,
@@ -2022,6 +2010,18 @@
    "il": 3,
    "ir": 1,
    "deg": 1
+  },
+  {
+   "t": 1798877556,
+   "il": 3,
+   "ir": 1,
+   "deg": 1
+  },
+  {
+   "t": 1798879353,
+   "il": 3,
+   "ir": 1,
+   "deg": 2
   }
  ],
  "indices": [
@@ -2064,7 +2064,7 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 7.5,
+     "frozen_hours": 8.5,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
@@ -2095,16 +2095,16 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 4.5,
+     "frozen_hours": 5.5,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
-     "reason": "התנועה חזרה רק בחלקה: 26 מטוסים מול חציון 48 שלפני האירוע (נכבה אחרי 2 בדיקות רצופות של 29 ומעלה)",
-     "reason_en": "Traffic only partly back: 26 aircraft vs a pre-event median of 48 (clears after 2 consecutive checks at 29 or more)",
-     "value": "26 מטוסים אזרחיים באזור",
-     "value_en": "26 civil aircraft in the area",
+     "reason": "תנועה אזרחית קרסה: 6 מטוסים מול חציון 48 (שתי בדיקות רצופות)",
+     "reason_en": "Civil traffic collapsed: 6 aircraft vs a median of 48 (two consecutive checks)",
+     "value": "6 מטוסים אזרחיים באזור",
+     "value_en": "6 civil aircraft in the area",
      "range": "27–65",
      "threshold_now": "פחות מ-17 מטוסים",
      "threshold_now_en": "<17 aircraft",
@@ -2128,14 +2128,14 @@
      "frozen": false,
      "frozen_hours": 0,
      "frozen_expired": false,
-     "ok": true,
-     "partial": true,
-     "partial_why": "תעבורה דלילה מדי לשיפוט — חציון 4 מתחת ל-5",
-     "partial_why_en": "traffic too thin to judge — median 4 below 5",
+     "ok": false,
+     "partial": false,
+     "partial_why": "",
+     "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "מטוס אחד מעל ירדן",
-     "value_en": "1 aircraft over Jordan",
+     "value": "",
+     "value_en": "",
      "range": "0–7",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2188,7 +2188,7 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 5.0,
+     "frozen_hours": 6.0,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
@@ -2196,8 +2196,8 @@
      "partial_why_en": "",
      "reason": "הוראה מבצעית בהתרעת שגרירות ארה\"ב: [IL] Security Alert: U.S. Embassy Jerusalem –January 2, 2027 (+7) — מאושר בשתי בדיקות רצופות",
      "reason_en": "US-embassy operational order: [IL] Security Alert: U.S. Embassy Jerusalem –January 2, 2027 (+7) — confirmed on two consecutive checks",
-     "value": "8 הוראות מבצעיות פעילות בפיד · 8/10 שגרירויות פרסמו התרעה ב-6 השעות האחרונות (הקשר בלבד, לא אות) · 10/10 נקראו",
-     "value_en": "8 active operational alert(s) in the feed · 8 of 10 embassies published an alert in the last 6 h (context only, not a signal) · 10/10 read",
+     "value": "8 הוראות מבצעיות פעילות בפיד · 10/10 נקראו",
+     "value_en": "8 active operational alert(s) in the feed · 10/10 read",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2258,9 +2258,9 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "2 מטוסים צבאיים באזור",
-     "value_en": "2 military aircraft in the area",
-     "range": "0–4",
+     "value": "0 מטוסים צבאיים באזור",
+     "value_en": "0 military aircraft in the area",
+     "range": "0–3",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
      "watch": "",
@@ -2352,8 +2352,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "46/100",
-     "value_en": "46/100",
+     "value": "49/100",
+     "value_en": "49/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2504,16 +2504,16 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 6.5,
+     "frozen_hours": 7.5,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
-     "reason": "ירידה חדה בקישוריות (merit-nt): 2 מול חציון 26, וגם ping-slash24 ×0.04, Google ×0.23 מהתחזית",
-     "reason_en": "Sharp connectivity drop (merit-nt): 2 vs a median of 26, and ping-slash24 0.04x, Google 0.23x its forecast",
-     "value": "קישוריות מתחת לרגיל: merit-nt 2 מול חציון 26 (×0.09) · ping-slash24 ×0.04 · Google ×0.23 מהתחזית",
-     "value_en": "Connectivity below normal: merit-nt 2 vs a median of 26 (0.09x) · ping-slash24 0.04x · Google 0.23x its forecast",
+     "reason": "ירידה חדה בקישוריות (merit-nt): 1 מול חציון 26, וגם ping-slash24 ×0.04, Google ×0.21 מהתחזית",
+     "reason_en": "Sharp connectivity drop (merit-nt): 1 vs a median of 26, and ping-slash24 0.04x, Google 0.21x its forecast",
+     "value": "קישוריות מתחת לרגיל: merit-nt 1 מול חציון 26 (×0.05) · ping-slash24 ×0.04 · Google ×0.21 מהתחזית",
+     "value_en": "Connectivity below normal: merit-nt 1 vs a median of 26 (0.05x) · ping-slash24 0.04x · Google 0.21x its forecast",
      "range": "22–34",
      "threshold_now": "merit-nt פחות מ-13 · ping-slash24 פחות מ-9,178 · Google פחות מ-50% מהתחזית (2 מתוך 3, 2 בדיקות רצופות)",
      "threshold_now_en": "merit-nt <13 · ping-slash24 <9,178 · Google <50% of its forecast (2 of 3, 2 consecutive checks)",
@@ -2605,9 +2605,9 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "2 מטוסים צבאיים באזור",
-     "value_en": "2 military aircraft in the area",
-     "range": "0–4",
+     "value": "0 מטוסים צבאיים באזור",
+     "value_en": "0 military aircraft in the area",
+     "range": "0–3",
      "threshold_now": "תצוגה בלבד",
      "threshold_now_en": "display only",
      "watch": "",
@@ -2699,8 +2699,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "46/100",
-     "value_en": "46/100",
+     "value": "49/100",
+     "value_en": "49/100",
      "range": "",
      "threshold_now": "",
      "threshold_now_en": "",
@@ -2722,16 +2722,16 @@
      "lit": true,
      "recovering": false,
      "frozen": true,
-     "frozen_hours": 6.0,
+     "frozen_hours": 7.0,
      "frozen_expired": false,
      "ok": true,
      "partial": false,
      "partial_why": "",
      "partial_why_en": "",
-     "reason": "קריסה בבדיקות RIPE Atlas המחוברות באיראן: 37 מול חציון 100 (בקרה — ישראל 43, תקין)",
-     "reason_en": "Collapse in connected RIPE Atlas probes in Iran: 37 vs a median of 100 (control - Israel 43, normal)",
-     "value": "37 חיישנים מחוברים באיראן (חציון 100; בקרה — ישראל 43)",
-     "value_en": "37 probes connected in Iran (median 100; control — Israel 43)",
+     "reason": "קריסה בבדיקות RIPE Atlas המחוברות באיראן: 41 מול חציון 100 (בקרה — ישראל 43, תקין)",
+     "reason_en": "Collapse in connected RIPE Atlas probes in Iran: 41 vs a median of 100 (control - Israel 43, normal)",
+     "value": "41 חיישנים מחוברים באיראן (חציון 100; בקרה — ישראל 43)",
+     "value_en": "41 probes connected in Iran (median 100; control — Israel 43)",
      "range": "88–104",
      "threshold_now": "פחות מ-50 חיישנים מחוברים, ב-2 בדיקות רצופות",
      "threshold_now_en": "<50 connected probes, on 2 consecutive checks",
@@ -2792,8 +2792,8 @@
      "partial_why_en": "",
      "reason": "",
      "reason_en": "",
-     "value": "איסטנבול→טהרן היום: 13 מתוך 14 המראות בוטלו (8 חברות) — שיעור הבסיס גבוה גם ביום שקט",
-     "value_en": "Istanbul→Tehran today: 13 of 14 departures cancelled (8 carriers) — the base rate is high on a quiet day",
+     "value": "איסטנבול→טהרן היום: 14 מתוך 14 המראות בוטלו (9 חברות) — שיעור הבסיס גבוה גם ביום שקט",
+     "value_en": "Istanbul→Tehran today: 14 of 14 departures cancelled (9 carriers) — the base rate is high on a quiet day",
      "range": "",
      "threshold_now": "נמדד ומוצג בלבד, לא הוחלט אם יהפוך לסמן מצביע",
      "threshold_now_en": "measured and displayed only, no decision on making it a voting indicator",
@@ -2857,7 +2857,7 @@
    ]
   }
  ],
- "sources_ok": 18,
+ "sources_ok": 17,
  "sources_total": 19,
  "families_total": 19,
  "context_total": 12,
@@ -2879,9 +2879,11 @@
   "top_streak": 3
  },
  "degraded": [
+  "מרחב אווירי ירדן",
   "שוק ניבוי — הפסקת האש (Polymarket)"
  ],
  "degraded_en": [
+  "Jordanian airspace",
   "Prediction market — the ceasefire (Polymarket)"
  ],
  "reduced": [
@@ -2892,7 +2894,7 @@
  ],
  "weather": {
   "voting": false,
-  "generated": "2027-01-02T07:42:48+00:00",
+  "generated": "2027-01-02T08:42:33+00:00",
   "title_he": "☁️ מזג אוויר — הקשר בלבד",
   "title_en": "☁️ Weather — context only",
   "disclaimer_he": "מידע בלבד — לא סמן. בדיקה לאחור של 6 אירועים (2024-2026) לא מצאה קשר בין עננות לתקיפות; בהיר אינו מעיד על סיכון.",
@@ -2910,7 +2912,7 @@
     "cat_en": "partly cloudy",
     "cat_he_pl": "מעוננים חלקית",
     "cat_en_pl": "partly cloudy",
-    "clim_pct": 52,
+    "clim_pct": 54,
     "n": 5,
     "points": [
      {
@@ -2928,13 +2930,13 @@
      {
       "he": "נתנז/פורדו",
       "en": "Natanz/Fordow",
-      "cloud": 34,
+      "cloud": 30,
       "cat": "partly"
      },
      {
       "he": "תבריז",
       "en": "Tabriz",
-      "cloud": 72,
+      "cloud": 74,
       "cat": "cloudy"
      },
      {
@@ -2944,10 +2946,10 @@
       "cat": "clear"
      }
     ],
-    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 23% · בעונה זו כ-52% מהחלונות המקבילים היו מעוננים חלקית",
-    "text_en": "Iran: partly cloudy · mean cloud cover 23% · this season ~52% of comparable 12-hour windows were partly cloudy",
-    "pts_he": "טהרן 4% · איספהאן 0% · נתנז/פורדו 34% · תבריז 72% · כרמנשאה 7%",
-    "pts_en": "Tehran 4% · Isfahan 0% · Natanz/Fordow 34% · Tabriz 72% · Kermanshah 7%"
+    "text_he": "איראן: מעונן חלקית · עננות ממוצעת 23% · בעונה זו כ-54% מהחלונות המקבילים היו מעוננים חלקית",
+    "text_en": "Iran: partly cloudy · mean cloud cover 23% · this season ~54% of comparable 12-hour windows were partly cloudy",
+    "pts_he": "טהרן 4% · איספהאן 0% · נתנז/פורדו 30% · תבריז 74% · כרמנשאה 7%",
+    "pts_en": "Tehran 4% · Isfahan 0% · Natanz/Fordow 30% · Tabriz 74% · Kermanshah 7%"
    },
    {
     "key": "israel",
@@ -2959,7 +2961,7 @@
     "cat_en": "cloudy",
     "cat_he_pl": "מעוננים",
     "cat_en_pl": "cloudy",
-    "clim_pct": 27,
+    "clim_pct": 26,
     "n": 1,
     "points": [
      {
@@ -2969,17 +2971,17 @@
       "cat": "cloudy"
      }
     ],
-    "text_he": "ישראל: מעונן · עננות ממוצעת 82% · בעונה זו כ-27% מהחלונות המקבילים היו מעוננים",
-    "text_en": "Israel: cloudy · mean cloud cover 82% · this season ~27% of comparable 12-hour windows were cloudy",
+    "text_he": "ישראל: מעונן · עננות ממוצעת 82% · בעונה זו כ-26% מהחלונות המקבילים היו מעוננים",
+    "text_en": "Israel: cloudy · mean cloud cover 82% · this season ~26% of comparable 12-hour windows were cloudy",
     "pts_he": "",
     "pts_en": ""
    }
   ],
   "fetched": "2027-01-02T03:12:49+00:00",
-  "age_h": 4.5,
+  "age_h": 5.5,
   "status": "ok",
-  "window_he": "10:00-22:00 (שעון ישראל)",
-  "window_en": "10:00–22:00 (Israel time)",
+  "window_he": "11:00-23:00 (שעון ישראל)",
+  "window_en": "11:00–23:00 (Israel time)",
   "updated_he": "נקרא ב-05:12",
   "updated_en": "read at 05:12",
   "climatology": true
